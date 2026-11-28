@@ -1,10 +1,10 @@
 {
-  "version": "1.1.1",
-  "file": "app-1.1.1.asar.gz",
-  "sha256": "07aa3551647248a5a8e986a3226c6bc179d4922ec890cadd2e812308596f19ff",
-  "size": 7742645,
+  "version": "1.2.0",
+  "file": "app-1.2.0.asar.gz",
+  "sha256": "55ce800f5867eaa10bf8330117f90e94e9c46d258766f94f7ead47fbff0c3777",
+  "size": 8199338,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
   "notes": "",
-  "released_at": "2026-11-28T19:58:51.141Z"
+  "released_at": "2026-11-28T21:08:39.843Z"
 }
