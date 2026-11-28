@@ -1,0 +1,10 @@
+{
+  "version": "1.1.1",
+  "file": "app-1.1.1.asar.gz",
+  "sha256": "07aa3551647248a5a8e986a3226c6bc179d4922ec890cadd2e812308596f19ff",
+  "size": 7742645,
+  "electron": "44.11.6",
+  "min_bundled": "1.1.0",
+  "notes": "",
+  "released_at": "2026-11-28T19:58:51.141Z"
+}
