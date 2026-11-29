@@ -1,10 +1,10 @@
 {
-  "version": "1.4.0",
-  "file": "app-1.4.0.asar.gz",
-  "sha256": "5caa22e62e052964703f30e2878ab6a8701f8798efeb5ffafbfa0b2b69ef8101",
-  "size": 8598778,
+  "version": "1.9.0",
+  "file": "app-1.9.0.asar.gz",
+  "sha256": "4ab3b4f4cdd4856018ec639e95f6a20e73b7ab0d910b3d50db8b2ea96c8bebe1",
+  "size": 9194759,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "",
-  "released_at": "2026-11-29T16:20:48.495Z"
+  "notes": "1.9.0: vaults and daily close, WhatsApp invoices, staff roster, category and brand tree, grouped sale buttons, Saudi notes and coins, check for updates, new sign-in page",
+  "released_at": "2026-11-29T22:04:07.171Z"
 }
