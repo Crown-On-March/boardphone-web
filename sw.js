@@ -1,8 +1,8 @@
 /* Board Phone POS service worker: caches the app shell only. Supabase traffic (/rest/, /auth/,
    /storage/, /functions/, realtime) and anything cross-origin is never cached or intercepted. */
-const VERSION = '1.2.0-mx0wk2io';
+const VERSION = '1.3.0-mx1n3ili';
 const CACHE = 'bp-shell-' + VERSION;
-const SHELL = ["./","./assets/zxing_reader-BCjuyud6.wasm","./assets/index-BTV2amJx.css","./assets/boot-DIfQgb6L.css","./assets/index-CA-W8s6Z.js","./assets/boot-BMb9GIua.js","./assets/ponyfill-BgO2iRT2.js","./assets/receipt-CU3XMNhl.js","./assets/excel-DwgkDnOA.js","./icon-color.png","./icon-reverse.png","./riyal.png","./logo-full.png","./manifest.webmanifest","./fonts/Almarai-300.ttf","./fonts/Almarai-400.ttf","./fonts/Almarai-700.ttf","./fonts/Almarai-800.ttf","./icons/icon-192.png","./icons/icon-512.png","./icons/favicon-64.png","./icons/apple-touch-icon.png"];
+const SHELL = ["./","./assets/zxing_reader-BCjuyud6.wasm","./assets/index-Cfice1Jj.css","./assets/boot-DIfQgb6L.css","./assets/index-B5cY_Njt.js","./assets/boot-DnpzR4xE.js","./assets/ponyfill-BgO2iRT2.js","./assets/excel-Bz1Rrr6s.js","./assets/xlsx-CbTSpprj.js","./icon-color.png","./icon-reverse.png","./riyal.png","./logo-full.png","./manifest.webmanifest","./fonts/Almarai-300.ttf","./fonts/Almarai-400.ttf","./fonts/Almarai-700.ttf","./fonts/Almarai-800.ttf","./icons/icon-192.png","./icons/icon-512.png","./icons/favicon-64.png","./icons/apple-touch-icon.png"];
 const NEVER = /\/(rest|auth|storage|functions|realtime)\/v\d/;
 
 self.addEventListener('install', (e) => {
