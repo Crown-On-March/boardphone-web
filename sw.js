@@ -1,8 +1,8 @@
 /* Board Phone POS service worker: caches the app shell only. Supabase traffic (/rest/, /auth/,
    /storage/, /functions/, realtime) and anything cross-origin is never cached or intercepted. */
-const VERSION = '1.9.2-mx2kajer';
+const VERSION = '1.9.3-mx2md253';
 const CACHE = 'bp-shell-' + VERSION;
-const SHELL = ["./","./assets/zxing_reader-BCjuyud6.wasm","./assets/i-DUF8-CF1.css","./assets/index-CnykTH0V.css","./assets/boot-6tsdUXfa.css","./assets/i-BZOeT9Hl.js","./assets/index-BLb-ayM2.js","./assets/receipt-DliUH8Ni.js","./assets/invoice-8scMP-hV.js","./assets/boot-D876naCM.js","./assets/client-config-DLNWM5Yv.js","./assets/ponyfill-BgO2iRT2.js","./assets/report-CSb4vEpR.js","./assets/core-CvohRKc0.js","./assets/excel-Bz1Rrr6s.js","./assets/xlsx-CbTSpprj.js","./icon-color.png","./icon-reverse.png","./riyal.png","./logo-full.png","./manifest.webmanifest","./fonts/Almarai-300.ttf","./fonts/Almarai-400.ttf","./fonts/Almarai-700.ttf","./fonts/Almarai-800.ttf","./icons/icon-192.png","./icons/icon-512.png","./icons/favicon-64.png","./icons/apple-touch-icon.png"];
+const SHELL = ["./","./assets/zxing_reader-BCjuyud6.wasm","./assets/i-DUF8-CF1.css","./assets/index-DKvPR6d8.css","./assets/boot-6tsdUXfa.css","./assets/i-BZOeT9Hl.js","./assets/index-DgnCqvjN.js","./assets/receipt-DliUH8Ni.js","./assets/invoice-8scMP-hV.js","./assets/boot-65fy82ob.js","./assets/client-config-DLNWM5Yv.js","./assets/ponyfill-BgO2iRT2.js","./assets/report-CSb4vEpR.js","./assets/core-CvohRKc0.js","./assets/excel-Bz1Rrr6s.js","./assets/xlsx-CbTSpprj.js","./icon-color.png","./icon-reverse.png","./riyal.png","./logo-full.png","./manifest.webmanifest","./fonts/Almarai-300.ttf","./fonts/Almarai-400.ttf","./fonts/Almarai-700.ttf","./fonts/Almarai-800.ttf","./icons/icon-192.png","./icons/icon-512.png","./icons/favicon-64.png","./icons/apple-touch-icon.png"];
 const NEVER = /\/(rest|auth|storage|functions|realtime)\/v\d/;
 
 self.addEventListener('install', (e) => {
