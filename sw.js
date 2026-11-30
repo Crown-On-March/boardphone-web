@@ -1,8 +1,8 @@
 /* Board Phone POS service worker: caches the app shell only. Supabase traffic (/rest/, /auth/,
    /storage/, /functions/, realtime) and anything cross-origin is never cached or intercepted. */
-const VERSION = '1.9.3-mx2md253';
+const VERSION = '1.9.4-mx2r1no6';
 const CACHE = 'bp-shell-' + VERSION;
-const SHELL = ["./","./assets/zxing_reader-BCjuyud6.wasm","./assets/i-DUF8-CF1.css","./assets/index-DKvPR6d8.css","./assets/boot-6tsdUXfa.css","./assets/i-BZOeT9Hl.js","./assets/index-DgnCqvjN.js","./assets/receipt-DliUH8Ni.js","./assets/invoice-8scMP-hV.js","./assets/boot-65fy82ob.js","./assets/client-config-DLNWM5Yv.js","./assets/ponyfill-BgO2iRT2.js","./assets/report-CSb4vEpR.js","./assets/core-CvohRKc0.js","./assets/excel-Bz1Rrr6s.js","./assets/xlsx-CbTSpprj.js","./icon-color.png","./icon-reverse.png","./riyal.png","./logo-full.png","./manifest.webmanifest","./fonts/Almarai-300.ttf","./fonts/Almarai-400.ttf","./fonts/Almarai-700.ttf","./fonts/Almarai-800.ttf","./icons/icon-192.png","./icons/icon-512.png","./icons/favicon-64.png","./icons/apple-touch-icon.png"];
+const SHELL = ["./","./assets/i-BpufEXgx.css","./assets/index-_65z5ceq.css","./assets/boot-6tsdUXfa.css","./assets/i-CyfH7nMZ.js","./assets/index-B8YAthsk.js","./assets/receipt-CCQZxmZu.js","./assets/invoice-BhJG5liM.js","./assets/boot-CCcTJqJd.js","./assets/client-config-DLNWM5Yv.js","./assets/Staff-SyYjED9b.js","./assets/ActivityLog-B4nAVNp9.js","./assets/Expenses-B55BwF88.js","./assets/Reports-3BpdgHbj.js","./assets/Settings-DE0p3VpR.js","./assets/Attendance-BMqWj5Ez.js","./assets/exporter-OxI0kM8D.js","./assets/PurchaseForm-BwbKTJAv.js","./assets/Products-CgaH35TT.js","./assets/Purchases-DjcsHOTp.js","./assets/Notes-D_LHxx2s.js","./assets/Insights-CVQQvrRJ.js","./assets/staffInsights-DsRmyDqq.js","./assets/DayClose-DeGxpem3.js","./assets/Vaults-ZbVESP0E.js","./assets/Roster-BMJ2DLOA.js","./assets/ponyfill-BgO2iRT2.js","./assets/report-CWzOWsUM.js","./assets/core-RA_73t5P.js","./assets/excel-DeSv9Eto.js","./icon-color.png","./icon-reverse.png","./riyal.png","./logo-full.png","./manifest.webmanifest","./fonts/Almarai-300.woff2","./fonts/Almarai-400.woff2","./fonts/Almarai-700.woff2","./fonts/Almarai-800.woff2","./icons/icon-192.png","./icons/icon-512.png","./icons/favicon-64.png","./icons/apple-touch-icon.png"];
 const NEVER = /\/(rest|auth|storage|functions|realtime)\/v\d/;
 
 self.addEventListener('install', (e) => {
@@ -44,5 +44,9 @@ self.addEventListener('fetch', (e) => {
     }).catch(() => lookup('./').then((r) => r || lookup(req))));
     return;
   }
-  e.respondWith(lookup(req).then((hit) => hit || fetch(req)));
+  // 1.9.4: files outside the shell (scanner wasm, Excel chunk, A4 fonts) are fetched once and kept in this build's cache
+  e.respondWith(lookup(req).then((hit) => hit || fetch(req).then((res) => {
+    if (res.ok && res.type === 'basic' && /\/(assets|fonts)\//.test(url.pathname)) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
+    return res;
+  })));
 });

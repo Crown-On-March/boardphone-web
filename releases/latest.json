@@ -1,10 +1,11 @@
 {
-  "version": "1.9.3",
-  "file": "app-1.9.3.asar.gz",
-  "sha256": "885de6ae4ce852c0ff6718c8790c767bcfbd784da9e00f7d04cb973ca07c4018",
-  "size": 13785706,
+  "version": "1.9.4",
+  "file": "app-1.9.4.asar.gz",
+  "sha256": "da97653105537ef66efb6d31aca588a620ded8f69686962d6758e33415510421",
+  "size": 11911386,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "مرتجع سريع (F6) واسترداد على البطاقة\nإعدادات أجهزة الشبكة الكاملة\nمطابقة البطاقة في إقفال اليوم\nدليل الاستخدام PDF من قائمة حسابك",
-  "released_at": "2026-11-30T01:58:37.112Z"
+  "notes": "أرقام الجوال من اليسار لليمين\nحماية إقفال اليوم\nتحديثات موقّعة رقمياً\nفتح أسرع على الجوال\nتحسينات سهولة الاستخدام",
+  "released_at": "2026-11-30T04:19:08.576Z",
+  "sig": "/z8lSm4j5LMzYc1yOM4Iii3JE5Wja1SUX2b1Fxw4tMVqFaqhCXwDWHE+qsLrqwUq033VYf4mXu+zwfKM0aBhDQ=="
 }
