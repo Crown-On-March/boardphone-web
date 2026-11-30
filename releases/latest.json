@@ -1,10 +1,10 @@
 {
-  "version": "1.9.1",
-  "file": "app-1.9.1.asar.gz",
-  "sha256": "916b714336c50e29d1800019c074691bebc0ca0397e48f8c85826b15ae21cd54",
-  "size": 9202829,
+  "version": "1.9.2",
+  "file": "app-1.9.2.asar.gz",
+  "sha256": "471a8c8f8895c3b7d4f418063bc070ea1c7bdf0ab357d9b0f0f7e86c7bd8b0b2",
+  "size": 9203178,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "1.9.1: narrow side bar, new top bar with section tabs, one account menu, product photos, reset vaults",
-  "released_at": "2026-11-29T23:46:46.449Z"
+  "notes": "1.9.2: no side bar, sections on top with their screens as tabs, bell and shortcuts always shown",
+  "released_at": "2026-11-30T01:00:40.547Z"
 }
