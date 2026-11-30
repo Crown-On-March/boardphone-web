@@ -1,11 +1,11 @@
 {
-  "version": "1.9.5",
-  "file": "app-1.9.5.asar.gz",
-  "sha256": "a293d201d75e59ccfa01aaae95e15dd677f7c77e95d6ba47ae1982e0604f61ef",
-  "size": 11910901,
+  "version": "1.9.6",
+  "file": "app-1.9.6.asar.gz",
+  "sha256": "0474e7a81b8f2bcda81d6ec1eada11f33f0d96433b66810101df985d900c5435",
+  "size": 11914785,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "اسم الناشر Crown-on-March في ويندوز\nأرقام الجوال من اليسار لليمين\nتحديثات موقّعة رقمياً",
-  "released_at": "2026-11-30T04:38:05.360Z",
-  "sig": "vu9Zvif4MjufEf5pM1phOp8HtAOIwg6xWCcrOQ/R1F602WqU88IHVMkPxpZ1JE9d33AZdVjdpxC0obPF14cNCw=="
+  "notes": "الفواتير المعلّقة كتبويبات (F8 و Ctrl+1..9)\nالسلة على اليمين أو اليسار\nالإعدادات › شاشة البيع\nخريطة اختصارات لوحة المفاتيح",
+  "released_at": "2026-11-30T13:03:50.493Z",
+  "sig": "pcRoYu5m+UV9GnEpwY+7P5KgA4btFZKzKvfF5PMrztIZgm42Hf7IhrXXVmFDgLv0Mg4LNY0rdXHYb/jKcI/LAA=="
 }
