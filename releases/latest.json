@@ -1,11 +1,11 @@
 {
-  "version": "1.9.4",
-  "file": "app-1.9.4.asar.gz",
-  "sha256": "da97653105537ef66efb6d31aca588a620ded8f69686962d6758e33415510421",
-  "size": 11911386,
+  "version": "1.9.5",
+  "file": "app-1.9.5.asar.gz",
+  "sha256": "a293d201d75e59ccfa01aaae95e15dd677f7c77e95d6ba47ae1982e0604f61ef",
+  "size": 11910901,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "أرقام الجوال من اليسار لليمين\nحماية إقفال اليوم\nتحديثات موقّعة رقمياً\nفتح أسرع على الجوال\nتحسينات سهولة الاستخدام",
-  "released_at": "2026-11-30T04:19:08.576Z",
-  "sig": "/z8lSm4j5LMzYc1yOM4Iii3JE5Wja1SUX2b1Fxw4tMVqFaqhCXwDWHE+qsLrqwUq033VYf4mXu+zwfKM0aBhDQ=="
+  "notes": "اسم الناشر Crown-on-March في ويندوز\nأرقام الجوال من اليسار لليمين\nتحديثات موقّعة رقمياً",
+  "released_at": "2026-11-30T04:38:05.360Z",
+  "sig": "vu9Zvif4MjufEf5pM1phOp8HtAOIwg6xWCcrOQ/R1F602WqU88IHVMkPxpZ1JE9d33AZdVjdpxC0obPF14cNCw=="
 }
