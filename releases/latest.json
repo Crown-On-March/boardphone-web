@@ -1,11 +1,11 @@
 {
-  "version": "1.9.6",
-  "file": "app-1.9.6.asar.gz",
-  "sha256": "0474e7a81b8f2bcda81d6ec1eada11f33f0d96433b66810101df985d900c5435",
-  "size": 11914785,
+  "version": "1.9.7",
+  "file": "app-1.9.7.asar.gz",
+  "sha256": "aba7b4f01c80dcf00bc02f2b6718df18d19405b5687269d9aad08ceb4c8a5dfc",
+  "size": 11944949,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "الفواتير المعلّقة كتبويبات (F8 و Ctrl+1..9)\nالسلة على اليمين أو اليسار\nالإعدادات › شاشة البيع\nخريطة اختصارات لوحة المفاتيح",
-  "released_at": "2026-11-30T13:03:50.493Z",
-  "sig": "pcRoYu5m+UV9GnEpwY+7P5KgA4btFZKzKvfF5PMrztIZgm42Hf7IhrXXVmFDgLv0Mg4LNY0rdXHYb/jKcI/LAA=="
+  "notes": "قسم جديد: العملاء والخدمات\nجهات الاتصال بالتصنيفات\nالصيانة: لوحة الطلبات ورسائل واتساب\nرابط متابعة وسند استلام الجهاز\nالتسليم بفاتورة وخصم القطع من المخزون",
+  "released_at": "2026-11-30T20:00:27.244Z",
+  "sig": "6NaXj1qeXh60TIDumVV3yAgU16ZbRe/7VhhnPiqqWEV5b+XbK4mt6ss2TOyQ8o1H92kJGRXdKA21hMuWETvCDg=="
 }
