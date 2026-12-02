@@ -1,11 +1,11 @@
 {
-  "version": "1.9.8",
-  "file": "app-1.9.8.asar.gz",
-  "sha256": "191fbd780e52f120cac99ebb547a2f7d96e50eb49b43484c1095c8d5e8fde0be",
-  "size": 19399193,
+  "version": "1.9.9",
+  "file": "app-1.9.9.asar.gz",
+  "sha256": "ea716c5affa390b3caacbd722c6145e86b9e8bbcf507d605245fbb2e3d504bad",
+  "size": 19043878,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "اسم وشعار جديد: Crown On March ومعالج إعداد بخطوات\nطلبات الشراء من الموردين مع الجدولة والاستلام\nالتقويم والمواعيد مع رابط للجوال\nماسح فواتير الشراء\nاستيراد وتصدير Excel ومبيعات البرنامج القديم في التقارير\nطباعة الملصقات وفترة التجربة\nرقم جوال العميل وطلب التقييم وتمارا",
-  "released_at": "2026-12-01T05:31:49.193Z",
-  "sig": "2EGIQUkGmJH5HKylwzw2GV1oXgE24y0O2CXGcxJg7bPQbCx2trk08nN1tDjpNyMUfFsdQKM0qNMfRPfY15Q7Cw=="
+  "notes": "إصلاح النصوص في الإعدادات\nتنبيه التحديث بجانب الجرس\nأنواع الملصقات\nالباركود المكرر: دمج، باركود جديد، إيقاف\nأنواع المنتج: المقاس واللون والسعة\nأيقونة جديدة للبرنامج\nالشريط العلوي: الأيقونة فوق الاسم",
+  "released_at": "2026-12-02T04:24:19.164Z",
+  "sig": "EueWP/q8sBsQDU6yaXKAW9HvK9qAmBnUnTb3EuUr9bLIcPKQ/jNQTIoFYPrM8uDcTxDLSICxqRCHoE4VWJkdBA=="
 }
