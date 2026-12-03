@@ -1,11 +1,11 @@
 {
-  "version": "2.1.0",
-  "file": "app-2.1.0.asar.gz",
-  "sha256": "8b8860170899ad40873d873134104c89fa88e25384337cbd76fcb2ffb779421c",
-  "size": 20498452,
+  "version": "2.1.1",
+  "file": "app-2.1.1.asar.gz",
+  "sha256": "5fddd1da7c58f8d8cea5e89bf8c9b26ecab5aa5ab69089d22ba770c9eb4692db",
+  "size": 21750847,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "صفحة دخول صباحية بالصحراء والشمس المشرقة\nحذف الموظف واسترجاعه مع بقاء اسمه في السجلات\nتحديث الموظف لأوقات توفّره في التقويم\nمكان واحد لأزرار الحفظ والمسودة والتراجع",
-  "released_at": "2026-12-03T12:31:14.726Z",
-  "sig": "sPdfg6Zlj1A0Rse2hjLRPCUDbYSHCbIzI2E8SrSXgSMbsFpredsoBTCeBhXAh6b6md6KVbO9W2BtKmAZUEw2DA=="
+  "notes": "الجوال كقارئ باركود للكمبيوتر: اربط جوالك برمز QR أو رمز من 6 أرقام\nكل باركود تمسحه بالجوال يذهب للشاشة المفتوحة: البيع، فحص المنتج والمخزون، الجرد، الشراء، الملصقات\nإعدادات كاملة وصلاحيات لكل دور",
+  "released_at": "2026-12-03T19:15:37.830Z",
+  "sig": "xyZfhRJY0v4QCwLatqlO+VInFmrqvyj6W7heK26KQ4QwUSuR+5sMwAN4uv3jXbxWnwyxV+Va4cx410W3kggRCg=="
 }
