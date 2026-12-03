@@ -1,11 +1,11 @@
 {
-  "version": "2.1.1",
-  "file": "app-2.1.1.asar.gz",
-  "sha256": "5fddd1da7c58f8d8cea5e89bf8c9b26ecab5aa5ab69089d22ba770c9eb4692db",
-  "size": 21750847,
+  "version": "2.1.2",
+  "file": "app-2.1.2.asar.gz",
+  "sha256": "d532e982c94399b3ef72e2916e21d42b4bb24ed9f85226b1fa8e752b7c6f14b8",
+  "size": 21920167,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "الجوال كقارئ باركود للكمبيوتر: اربط جوالك برمز QR أو رمز من 6 أرقام\nكل باركود تمسحه بالجوال يذهب للشاشة المفتوحة: البيع، فحص المنتج والمخزون، الجرد، الشراء، الملصقات\nإعدادات كاملة وصلاحيات لكل دور",
-  "released_at": "2026-12-03T19:15:37.830Z",
-  "sig": "xyZfhRJY0v4QCwLatqlO+VInFmrqvyj6W7heK26KQ4QwUSuR+5sMwAN4uv3jXbxWnwyxV+Va4cx410W3kggRCg=="
+  "notes": "",
+  "released_at": "2026-12-03T21:09:06.559Z",
+  "sig": "RhO0rWBghPDtj2Ja9z06U9GqrmGI1k3j7lR+o12hMomspdSdv4WK1pVPMbMvBMlxzskAid5iVwEp4VsF9JmZCg=="
 }
