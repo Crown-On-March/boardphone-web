@@ -1,8 +1,8 @@
 /* Crown On March POS service worker: caches the app shell only. Supabase traffic (/rest/, /auth/,
    /storage/, /functions/, realtime) and anything cross-origin is never cached or intercepted. */
-const VERSION = '2.1.2-mx8glcef';
+const VERSION = '2.2.0-mx91292y';
 const CACHE = 'bp-shell-' + VERSION;
-const SHELL = ["./","./assets/account-CoAcUR7B.css","./assets/index-BwTDXqU0.css","./assets/themes200-DSDm5AsK.css","./assets/r-DOx1VDEp.css","./assets/invoice-page-BpufEXgx.css","./assets/boot-6tsdUXfa.css","./assets/Login-CbD1dOHC.css","./assets/account-nzs8n28S.js","./assets/i-BghKAR3D.js","./assets/index-BNBeka3R.js","./assets/business-types-DcuC07wB.js","./assets/themes200-BJAXr4Mj.js","./assets/index-FE02xDAA.js","./assets/preload-helper-Dp1pzeXC.js","./assets/_commonjsHelpers-Cpj98o6Y.js","./assets/r-o1A28t8w.js","./assets/modulepreload-polyfill-B5Qt9EMX.js","./assets/invoice-2ETQeUj4.js","./assets/boot-CY-u3-8L.js","./assets/Login-BfKeXgXd.js","./assets/Brand-DNS4YZYx.js","./assets/receipt-BRee6eLQ.js","./assets/invoice-send-D5eM_zWc.js","./assets/ActivityLog-aqtWJzyD.js","./assets/Expenses-B8icGrTN.js","./assets/Reports-B8NMsatQ.js","./assets/Settings-e83YDDdf.js","./assets/actbar-bmmm0CAY.js","./assets/Staff-BJa6ubsg.js","./assets/Attendance-C2IxgNyo.js","./assets/PurchaseForm-DScW270j.js","./assets/Products-DYMDdG9v.js","./assets/scan-Cuuh69Fr.js","./assets/barcodegen-hdQkUWKA.js","./assets/Purchases-BknJkUZe.js","./assets/Labels-DdD_dq9h.js","./assets/Notes-Cm4JN6Qx.js","./assets/Insights-B8hV27tJ.js","./assets/staffInsights-BNrKRUim.js","./assets/DayClose-D6pFCUfN.js","./assets/Vaults-BPF-SqdA.js","./assets/Roster-Dm5GhIvD.js","./assets/Contacts-BfXPcSfW.js","./assets/Views-Bn-NgTFS.js","./assets/Repairs-IUox2wWr.js","./assets/RepairSettings-Bn2SwZyZ.js","./assets/repairs-6ItpiFcT.js","./assets/Orders-DrvCqDWd.js","./assets/Calendar-BklJsi0t.js","./assets/PhoneScan-BvLciihj.js","./assets/dataio-B-qdyP19.js","./assets/exporter-CcoyoeEZ.js","./assets/client-yNuliyz7.js","./assets/index-DNRf-bvf.js","./assets/client-config-DG3y5wNH.js","./assets/ponyfill-BgO2iRT2.js","./assets/core-RA_73t5P.js","./assets/report-CWzOWsUM.js","./assets/excel-DeSv9Eto.js","./icon-color.png","./icon-reverse.png","./riyal.png","./logo-full.png","./manifest.webmanifest","./fonts/Almarai-300.woff2","./fonts/Almarai-400.woff2","./fonts/Almarai-700.woff2","./fonts/Almarai-800.woff2","./icons/icon-192.png","./icons/icon-512.png","./icons/favicon-64.png","./icons/apple-touch-icon.png"];
+const SHELL = ["./","./assets/account-CoAcUR7B.css","./assets/index-Cluirl_x.css","./assets/themes200-DSDm5AsK.css","./assets/r-DOx1VDEp.css","./assets/invoice-page-BpufEXgx.css","./assets/boot-6tsdUXfa.css","./assets/Login-CbD1dOHC.css","./assets/account-BM3AV8pM.js","./assets/i-DHTIonzL.js","./assets/index-ByDq8Cqn.js","./assets/business-types-DcuC07wB.js","./assets/themes200-BGpflIZD.js","./assets/index-FE02xDAA.js","./assets/preload-helper-Dp1pzeXC.js","./assets/_commonjsHelpers-Cpj98o6Y.js","./assets/r-BUAAWrEk.js","./assets/modulepreload-polyfill-B5Qt9EMX.js","./assets/invoice-CQNquWcG.js","./assets/boot-D1lkm_i5.js","./assets/Login-B9d7VxjX.js","./assets/Brand-nNLRH0Vf.js","./assets/receipt-DbuHkOco.js","./assets/brand-B-S87x3C.js","./assets/invoice-send-DgTFhAhu.js","./assets/ActivityLog-D8-qXOPE.js","./assets/Expenses-Bmees52t.js","./assets/Reports-Dj_Jy9y5.js","./assets/Settings-DCg59rVs.js","./assets/actbar-bmmm0CAY.js","./assets/Staff-BNAOsjaD.js","./assets/Attendance--ZjkoedZ.js","./assets/PurchaseForm-D18pdHnr.js","./assets/Products-CZtotwce.js","./assets/Purchases-BziNsrqJ.js","./assets/Labels-diw2yPvF.js","./assets/Notes-Ct_G7YdU.js","./assets/Insights-BByVXe6X.js","./assets/staffInsights-DxaYhJoF.js","./assets/DayClose-DqlRR2Ox.js","./assets/Vaults-DxsmKg1A.js","./assets/Roster-Dpv8r4oW.js","./assets/Contacts-D0xGJ7Mu.js","./assets/Views-BquQgEwR.js","./assets/Repairs-CuYX2beF.js","./assets/RepairSettings-CoCgoDod.js","./assets/repairs-BbDjp82w.js","./assets/Orders-Dy395IX0.js","./assets/Calendar-DcYQkZR-.js","./assets/PhoneScan-JbSYNfme.js","./assets/dataio-Vc-ifog_.js","./assets/exporter-tMy9vdEm.js","./assets/client-yNuliyz7.js","./assets/index-DNRf-bvf.js","./assets/client-config-DG3y5wNH.js","./assets/ponyfill-BgO2iRT2.js","./assets/core-RA_73t5P.js","./assets/report-CWzOWsUM.js","./assets/excel-DeSv9Eto.js","./icon-color.png","./icon-reverse.png","./riyal.png","./logo-full.png","./manifest.webmanifest","./fonts/Almarai-300.woff2","./fonts/Almarai-400.woff2","./fonts/Almarai-700.woff2","./fonts/Almarai-800.woff2","./icons/icon-192.png","./icons/icon-512.png","./icons/favicon-64.png","./icons/apple-touch-icon.png","./sounds/chime.mp3","./sounds/bells.mp3","./sounds/coins.mp3","./sounds/pop.mp3","./sounds/oud.mp3","./sounds/overdue.mp3"];
 const NEVER = /\/(rest|auth|storage|functions|realtime)\/v\d/;
 
 self.addEventListener('install', (e) => {
@@ -49,4 +49,27 @@ self.addEventListener('fetch', (e) => {
     if (res.ok && res.type === 'basic' && /\/(assets|fonts)\//.test(url.pathname)) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
     return res;
   })));
+});
+
+// 2.4 phone notifications (Web Push from the Edge Function notify-push): show it, and open the app on the screen it
+// is about when tapped (an open tab is focused and told where to go; else a new one opens at that screen).
+self.addEventListener('push', (e) => {
+  let d = {};
+  try { d = e.data ? e.data.json() : {}; } catch { d = { title: e.data ? e.data.text() : '' }; }
+  const title = d.title || 'Crown On March POS';
+  e.waitUntil(self.registration.showNotification(title, {
+    body: d.body || '', tag: d.tag || undefined, renotify: !!d.tag, icon: './icons/icon-192.png', badge: './icons/favicon-64.png',
+    lang: d.lang || 'ar', dir: d.lang === 'en' ? 'ltr' : 'rtl', data: { go: d.go || null },
+  }));
+});
+self.addEventListener('notificationclick', (e) => {
+  e.notification.close();
+  const go = (e.notification.data && e.notification.data.go) || null;
+  e.waitUntil((async () => {
+    const all = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    const tab = all.find((c) => new URL(c.url).origin === self.location.origin);
+    if (tab) { await tab.focus(); tab.postMessage({ type: 'bp-notify-open', go }); return; }
+    const hash = go && go.page ? `#${go.page}` : '';
+    await self.clients.openWindow(`./${hash}`);
+  })());
 });

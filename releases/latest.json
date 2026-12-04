@@ -1,11 +1,11 @@
 {
-  "version": "2.1.3",
-  "file": "app-2.1.3.asar.gz",
-  "sha256": "4be6df5adaa42c059bcc7ab21ae2c76bab571e4569485623037dfeb75e2f6468",
-  "size": 22100013,
+  "version": "2.2.0",
+  "file": "app-2.2.0.asar.gz",
+  "sha256": "508c8275bfafcab83a41282fa3c2b0803ea8936d39f297b3a365cbe82bf65203",
+  "size": 30190589,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "",
-  "released_at": "2026-12-04T07:41:28.351Z",
-  "sig": "0/3onP1kwqjmIYCzesm96FF9EE1fghtixXP1GFSWGB0/Hc3sQDL0ZgfmXFucaAsvkkBR2nNWRAPjLedQ6jTnAQ=="
+  "notes": "مستويات الدخول ونقل الملكية • منتجات الخدمة • طلبات العملاء الخاصة • المصروفات المتكررة والتنبيهات على الكمبيوتر والجوال • شريط علوي بأسلوب وورد • بطاقة جهة الاتصال بفهرس الحروف • رمز تقييم أكبر في الفاتورة",
+  "released_at": "2026-12-04T13:36:28.229Z",
+  "sig": "tM8HEbWJ2isuHhRon7EJAHKe0UsGFy99CUv3u+EXLy37O49ZQ/kOlT19Ddnb6ph0LhannBAt1K7T/vDcsrizCw=="
 }
