@@ -1,11 +1,11 @@
 {
-  "version": "2.3.4",
-  "file": "app-2.3.4.asar.gz",
-  "sha256": "55fc27c9570bb0021da4174c72b76f0780873a0c42288d62a43240b7b5e4f398",
-  "size": 35021036,
+  "version": "2.3.5",
+  "file": "app-2.3.5.asar.gz",
+  "sha256": "fa062b88421a9879fe32babab3f5e26387618d3936f0e830a7e2d85875613a77",
+  "size": 35019043,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "ورق الملصقات في مكان واحد (الإعدادات › الطابعات) لكل الملصقات ومصمم الملصقات",
-  "released_at": "2026-12-06T05:07:51.009Z",
-  "sig": "VXNq1Bx/u2JukRn3iamlAeR5uvhn/OVnthkw27vo0QUDumttmd++h68Xqr6BFRW5Ektpd241xwd83PSz1IfjAg=="
+  "notes": "إصلاح: الإيصال لا ينقصّ من اليمين أو اليسار (عرض الطباعة قابل للتعديل في الإعدادات › الطابعات)",
+  "released_at": "2026-12-06T05:42:51.810Z",
+  "sig": "r2cREnSv0iRwr9FKVeblh6I4QpA+6ssFuWVxyMIsn/iihKfjDiyVvHoSJhChV/hl5piDwNzl1xKpnev/ZJYnDw=="
 }
