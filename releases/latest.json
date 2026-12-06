@@ -1,11 +1,11 @@
 {
-  "version": "2.4.1",
-  "file": "app-2.4.1.asar.gz",
-  "sha256": "2517da58d42eba59dfe30ff2e5df2061f2cbdf4b40e7cb3865b89777637ae15e",
-  "size": 46163441,
+  "version": "2.4.2",
+  "file": "app-2.4.2.asar.gz",
+  "sha256": "083150c96337e2f4fe8e07d309ece6179f2b2f519d446c06b26b0d6867d12bdb",
+  "size": 46445198,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "صلاحيات أوسع للكاشير: سطر «الصيانة» في الصلاحيات مع مفاتيح تفصيلية، الكاشير يعدّل طلبات الصيانة ويطبع الملصقات، صفحة «قوالب الأدوار»، رمز المشرف للأزرار المقفلة، وسجل تعديلات طلب الصيانة",
-  "released_at": "2026-12-06T17:19:11.215Z",
-  "sig": "btSoK7NJmUjXQsns0cuTp8fTqM8PZX0rGp/WM/uGd9UJ8yXMF7jL2XQqMLgaq44wRuA/6uaFfT0CwL2Aj6PbBQ=="
+  "notes": "الكاشير يضيف ويعدّل المنتجات والكمية مع السبب، طلبات العملاء، الخصم حتى التكلفة + هامش، إضافة المنتجات الفرعية مع التخصيص",
+  "released_at": "2026-12-06T20:08:20.706Z",
+  "sig": "DfkKVmwfNbYHfCRehopK8QyafaBF88bCry7e7ZsNe04l/CMtpbKZlf2qDbf/uHzPI5JPM37cQBLOd+5/5M4oCA=="
 }
