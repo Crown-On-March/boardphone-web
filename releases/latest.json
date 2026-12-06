@@ -1,11 +1,11 @@
 {
-  "version": "2.3.2",
-  "file": "app-2.3.2.asar.gz",
-  "sha256": "1d375e561f1cf8dde622a76a6e0550097c0a17d4639c39d153c3debcab07fb6a",
-  "size": 35017450,
+  "version": "2.3.3",
+  "file": "app-2.3.3.asar.gz",
+  "sha256": "c7a9b87030f9f3105b82e3cd8ef4871e855159b13635a474098aa58fc10d0c32",
+  "size": 35020769,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "الإعدادات › الطابعات: طابعة لكل نوع (الفواتير، A4، الملصقات) والطباعة مباشرة بدون نافذة ويندوز • حالة الطابعة وصفحة تجريبية • فتح نافذة الطباعة تلقائياً إذا كانت الطابعة مطفأة",
-  "released_at": "2026-12-06T04:22:08.826Z",
-  "sig": "3v13ErSYMIZBMVXANwMbSH5EJWi3DGoAH6Jhefwda5gQaT52mutEDUFIirIQ55Xieic18iDgqw4UllCcuIZnAQ=="
+  "notes": "إصلاح: فاتورة الإيصال تُطبع كاملة على ورق الطابعة عند الطباعة المباشرة",
+  "released_at": "2026-12-06T04:45:13.184Z",
+  "sig": "d3plYGuvn+1mKB+bBp3q4pSruM4O0pPKe+TA3rSLtguHnqXflE97ssJ15X7yYwcW3n99Lw/4CLGOsE4mpDdaBQ=="
 }
