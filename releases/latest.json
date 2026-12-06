@@ -1,11 +1,11 @@
 {
-  "version": "2.4.2",
-  "file": "app-2.4.2.asar.gz",
-  "sha256": "083150c96337e2f4fe8e07d309ece6179f2b2f519d446c06b26b0d6867d12bdb",
-  "size": 46445198,
+  "version": "2.4.3",
+  "file": "app-2.4.3.asar.gz",
+  "sha256": "e1635c2e705d86a654bc2d61fadb6c4ae50800f5acd943be129c1fae312b6ae9",
+  "size": 46815420,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "الكاشير يضيف ويعدّل المنتجات والكمية مع السبب، طلبات العملاء، الخصم حتى التكلفة + هامش، إضافة المنتجات الفرعية مع التخصيص",
-  "released_at": "2026-12-06T20:08:20.706Z",
-  "sig": "DfkKVmwfNbYHfCRehopK8QyafaBF88bCry7e7ZsNe04l/CMtpbKZlf2qDbf/uHzPI5JPM37cQBLOd+5/5M4oCA=="
+  "notes": "شكل جديد لأقسام وماركات شاشة البيع (أيقونات التطبيقات افتراضياً) مع خمسة أشكال وإعدادات",
+  "released_at": "2026-12-06T20:24:53.532Z",
+  "sig": "M/evyz7CU+qD1Ejjws+/GJJ0t9wI27Hz2r8tyOZ5CrSVr90I5PPSsajNL2zHs7X9G5AGO2KBMbUub/YmCE0VAw=="
 }
