@@ -1,11 +1,11 @@
 {
-  "version": "2.4.0",
-  "file": "app-2.4.0.asar.gz",
-  "sha256": "40d39028ecc9ab83b1c6fab311ec4098e3f97810f48b81b07ff15118dcdeff36",
-  "size": 46450853,
+  "version": "2.4.1",
+  "file": "app-2.4.1.asar.gz",
+  "sha256": "2517da58d42eba59dfe30ff2e5df2061f2cbdf4b40e7cb3865b89777637ae15e",
+  "size": 46163441,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "سلة البيع بأشكال جديدة والدفع بضغطة، الخصم F4 على الفاتورة أو أصناف محددة، الحاسبة، صورة المنتج كبيرة، قراءة فاتورة المورد مجاناً، والأصناف المحددة أعلى قائمة الملصقات",
-  "released_at": "2026-12-06T13:07:52.846Z",
-  "sig": "dlFVd1aCOCcE0LunKnhay11RGGYAuBUZazy3c1g8NP1ex2ZD3ZASExpJN4fH1N/FWYvhJkWJ0d3GF43H4YHiCw=="
+  "notes": "صلاحيات أوسع للكاشير: سطر «الصيانة» في الصلاحيات مع مفاتيح تفصيلية، الكاشير يعدّل طلبات الصيانة ويطبع الملصقات، صفحة «قوالب الأدوار»، رمز المشرف للأزرار المقفلة، وسجل تعديلات طلب الصيانة",
+  "released_at": "2026-12-06T17:19:11.215Z",
+  "sig": "btSoK7NJmUjXQsns0cuTp8fTqM8PZX0rGp/WM/uGd9UJ8yXMF7jL2XQqMLgaq44wRuA/6uaFfT0CwL2Aj6PbBQ=="
 }
