@@ -1,11 +1,11 @@
 {
-  "version": "2.3.5",
-  "file": "app-2.3.5.asar.gz",
-  "sha256": "fa062b88421a9879fe32babab3f5e26387618d3936f0e830a7e2d85875613a77",
-  "size": 35019043,
+  "version": "2.3.6",
+  "file": "app-2.3.6.asar.gz",
+  "sha256": "934fa42cbb73ee09f90ebe58e3c5ffac830a0d3ea88a52853cc4694214192e38",
+  "size": 35044322,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "إصلاح: الإيصال لا ينقصّ من اليمين أو اليسار (عرض الطباعة قابل للتعديل في الإعدادات › الطابعات)",
-  "released_at": "2026-12-06T05:42:51.810Z",
-  "sig": "r2cREnSv0iRwr9FKVeblh6I4QpA+6ssFuWVxyMIsn/iihKfjDiyVvHoSJhChV/hl5piDwNzl1xKpnev/ZJYnDw=="
+  "notes": "لكل إعداد طباعة مكان واحد: الرول والتذييل في قالب الفاتورة، النسخ في الإعدادات › الطابعات، وإيصالات الصيانة وإغلاق اليوم على نفس الرول",
+  "released_at": "2026-12-06T06:31:26.821Z",
+  "sig": "XbgQzhXN0JXbgaYOP+x45gmdHY6Lb3QNzJb4TM7M+E+Ur9bEbC2TdH4vjPx6//4qXV9MKzh1iB8CP1V5T8UbAw=="
 }
