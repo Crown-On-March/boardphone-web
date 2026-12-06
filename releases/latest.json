@@ -1,11 +1,11 @@
 {
-  "version": "2.3.6",
-  "file": "app-2.3.6.asar.gz",
-  "sha256": "934fa42cbb73ee09f90ebe58e3c5ffac830a0d3ea88a52853cc4694214192e38",
-  "size": 35044322,
+  "version": "2.3.7",
+  "file": "app-2.3.7.asar.gz",
+  "sha256": "e7c7e673b5c6e54ff1ada7f87fc5395ff82be26d7d3abfedc65851e28c680ec6",
+  "size": 35151218,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "لكل إعداد طباعة مكان واحد: الرول والتذييل في قالب الفاتورة، النسخ في الإعدادات › الطابعات، وإيصالات الصيانة وإغلاق اليوم على نفس الرول",
-  "released_at": "2026-12-06T06:31:26.821Z",
-  "sig": "XbgQzhXN0JXbgaYOP+x45gmdHY6Lb3QNzJb4TM7M+E+Ur9bEbC2TdH4vjPx6//4qXV9MKzh1iB8CP1V5T8UbAw=="
+  "notes": "الإعدادات › الطابعات: تبويب لكل طابعة فيه كل إعداداتها مع معاينة حيّة بنفس مقاس الطباعة",
+  "released_at": "2026-12-06T07:12:48.151Z",
+  "sig": "bk0ToI40pd0GoiEVfJ+NLero5X2uQcfpiu6F8GvOZL2dlsI3eaWI4WIXoyStNRxk3aTi4Z3UKZ13GUjo+v/UDw=="
 }

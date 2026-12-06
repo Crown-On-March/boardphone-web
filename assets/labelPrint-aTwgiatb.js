@@ -1,0 +1,1 @@
+import{a}from"./themes200-B4nUeE-R.js";import{cu as t}from"./receipt-DUEvxFa1.js";function l(r,e){return{html:r,page:"label",slot:"label",...e&&e.send==="printer"?{usePrinterPage:!0}:e?{pageMm:t(e)}:{}}}const s=(r,e)=>a("print:html",l(r,e));export{l,s as p};
