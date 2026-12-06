@@ -1,11 +1,11 @@
 {
-  "version": "2.3.3",
-  "file": "app-2.3.3.asar.gz",
-  "sha256": "c7a9b87030f9f3105b82e3cd8ef4871e855159b13635a474098aa58fc10d0c32",
-  "size": 35020769,
+  "version": "2.3.4",
+  "file": "app-2.3.4.asar.gz",
+  "sha256": "55fc27c9570bb0021da4174c72b76f0780873a0c42288d62a43240b7b5e4f398",
+  "size": 35021036,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "إصلاح: فاتورة الإيصال تُطبع كاملة على ورق الطابعة عند الطباعة المباشرة",
-  "released_at": "2026-12-06T04:45:13.184Z",
-  "sig": "d3plYGuvn+1mKB+bBp3q4pSruM4O0pPKe+TA3rSLtguHnqXflE97ssJ15X7yYwcW3n99Lw/4CLGOsE4mpDdaBQ=="
+  "notes": "ورق الملصقات في مكان واحد (الإعدادات › الطابعات) لكل الملصقات ومصمم الملصقات",
+  "released_at": "2026-12-06T05:07:51.009Z",
+  "sig": "VXNq1Bx/u2JukRn3iamlAeR5uvhn/OVnthkw27vo0QUDumttmd++h68Xqr6BFRW5Ektpd241xwd83PSz1IfjAg=="
 }
