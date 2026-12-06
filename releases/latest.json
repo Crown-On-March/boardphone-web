@@ -1,11 +1,11 @@
 {
-  "version": "2.3.7",
-  "file": "app-2.3.7.asar.gz",
-  "sha256": "e7c7e673b5c6e54ff1ada7f87fc5395ff82be26d7d3abfedc65851e28c680ec6",
-  "size": 35151218,
+  "version": "2.4.0",
+  "file": "app-2.4.0.asar.gz",
+  "sha256": "40d39028ecc9ab83b1c6fab311ec4098e3f97810f48b81b07ff15118dcdeff36",
+  "size": 46450853,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "الإعدادات › الطابعات: تبويب لكل طابعة فيه كل إعداداتها مع معاينة حيّة بنفس مقاس الطباعة",
-  "released_at": "2026-12-06T07:12:48.151Z",
-  "sig": "bk0ToI40pd0GoiEVfJ+NLero5X2uQcfpiu6F8GvOZL2dlsI3eaWI4WIXoyStNRxk3aTi4Z3UKZ13GUjo+v/UDw=="
+  "notes": "سلة البيع بأشكال جديدة والدفع بضغطة، الخصم F4 على الفاتورة أو أصناف محددة، الحاسبة، صورة المنتج كبيرة، قراءة فاتورة المورد مجاناً، والأصناف المحددة أعلى قائمة الملصقات",
+  "released_at": "2026-12-06T13:07:52.846Z",
+  "sig": "dlFVd1aCOCcE0LunKnhay11RGGYAuBUZazy3c1g8NP1ex2ZD3ZASExpJN4fH1N/FWYvhJkWJ0d3GF43H4YHiCw=="
 }
