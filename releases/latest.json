@@ -1,11 +1,11 @@
 {
-  "version": "2.3.1",
-  "file": "app-2.3.1.asar.gz",
-  "sha256": "70a714ec857df5ece193b5466644c84e4c3ee6a51a53de04d48e2000d712d5e8",
-  "size": 34480876,
+  "version": "2.3.2",
+  "file": "app-2.3.2.asar.gz",
+  "sha256": "1d375e561f1cf8dde622a76a6e0550097c0a17d4639c39d153c3debcab07fb6a",
+  "size": 35017450,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "ملصقات 38×25 بالمقاس الصحيح بدون تدوير • مصمم الملصقات وملصق المعايرة • رمز الريال يسار السعر • قارئ الجوال: الكتابة في الخانة المحددة على الكمبيوتر",
-  "released_at": "2026-12-05T21:43:58.495Z",
-  "sig": "wu7f8s4kg7CKOqbyMDk0pwrjS8lwAYqONwtpZVzFST4GG9959Z7jmJTxwjOmv6LU39/EKnvEfy0Wt+n+DH1uCQ=="
+  "notes": "الإعدادات › الطابعات: طابعة لكل نوع (الفواتير، A4، الملصقات) والطباعة مباشرة بدون نافذة ويندوز • حالة الطابعة وصفحة تجريبية • فتح نافذة الطباعة تلقائياً إذا كانت الطابعة مطفأة",
+  "released_at": "2026-12-06T04:22:08.826Z",
+  "sig": "3v13ErSYMIZBMVXANwMbSH5EJWi3DGoAH6Jhefwda5gQaT52mutEDUFIirIQ55Xieic18iDgqw4UllCcuIZnAQ=="
 }
