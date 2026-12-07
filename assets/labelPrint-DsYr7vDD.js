@@ -1,1 +1,0 @@
-import{a}from"./v2600-sixasks-c8ps3Xm2.js";import{dT as t}from"./receipt-C2VcQdTH.js";function l(r,e){return{html:r,page:"label",slot:"label",...e&&e.send==="printer"?{usePrinterPage:!0}:e?{pageMm:t(e)}:{}}}const s=(r,e)=>a("print:html",l(r,e));export{l,s as p};
