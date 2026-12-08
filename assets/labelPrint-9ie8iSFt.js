@@ -1,1 +1,0 @@
-import{a}from"./v300-photoscan-CI3n3PXA.js";import{e4 as t}from"./invoice-send-B6Lksw5J.js";function l(r,e){return{html:r,page:"label",slot:"label",...e&&e.send==="printer"?{usePrinterPage:!0}:e?{pageMm:t(e)}:{}}}const s=(r,e)=>a("print:html",l(r,e));export{l,s as p};
