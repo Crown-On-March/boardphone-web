@@ -1,11 +1,11 @@
 {
-  "version": "2.7.1",
-  "file": "app-2.7.1.asar.gz",
-  "sha256": "589372fae3bf63a44eb8feb3631a76dda55dfc89b11c8c867edc43dd4f43806d",
-  "size": 44550533,
+  "version": "2.8.0",
+  "file": "app-2.8.0.asar.gz",
+  "sha256": "457dee8d20e2db355e78c0d5b5be7f654020c0a89d8884c23510e3a860f13568",
+  "size": 45075194,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "إصلاح التحديث داخل البرنامج (BAD_SIZE): صار التحديث أصغر ويعمل من جديد",
-  "released_at": "2026-12-08T08:35:20.604Z",
-  "sig": "ciLbEtCPCUxp4QalhRzoPIlQU44irrQsz4P2lgKh3Q2EkJriyZXGJcqwP6QJsArSpU4PJ6xGG0VYT4UILbWCCg=="
+  "notes": "إصلاح حذف المنتج الرئيسي مع أنواعه، والبحث بالكاميرا وتصوير المنتجات من الجوال، و103 أيقونات للأقسام",
+  "released_at": "2026-12-08T13:20:18.131Z",
+  "sig": "ovGzf4msqHL27It3L8yIDsuN76DRLJxVLSUfN6LjGml4jH23tZoqaeTr9BejLjnizskOK6MrBPJrgFVvQHd5Cw=="
 }
