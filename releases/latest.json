@@ -1,11 +1,11 @@
 {
-  "version": "2.6.2",
-  "file": "app-2.6.2.asar.gz",
-  "sha256": "64df77fc3332ed1ad4ce4504c80dc9dc70bdcc9b5555f349da79c135b5da20ee",
-  "size": 52196155,
+  "version": "2.7.0",
+  "file": "app-2.7.0.asar.gz",
+  "sha256": "2c8cc5deca55e7be33c01cc3d2da3bbf8103d039c83b32855e96f36e255a2b33",
+  "size": 53330099,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "أنواع المنتجات: حسب الطلب ومن رصيد، أرصدة الشحن وربحها",
-  "released_at": "2026-12-08T01:33:19.022Z",
-  "sig": "GKRhJwp2krQjW6DDEAnP5ZL1kZUVx6xSFv2Hb+wACsa5KhibWPcJlrwtLudlcNfVIDt5WGA/jHYCijoEPfzDBw=="
+  "notes": "نسخة احتياطية يومية على كمبيوتر المحل، والأنواع الفرعية لكل أنواع المنتجات",
+  "released_at": "2026-12-08T02:09:10.927Z",
+  "sig": "G5Sb+k1Ij6oPdstbJ3Rjx1flPZAuZrbV9TfLdsL2f335hDhXPbqu5g+xZ0f+CyIuYwjaqLYDe86Q4GbKnm7iCg=="
 }
