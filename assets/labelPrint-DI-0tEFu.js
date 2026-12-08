@@ -1,1 +1,0 @@
-import{a}from"./v251-paydevices-BF2mjKla.js";import{dY as t}from"./invoice-send-BxSVJIA-.js";function l(r,e){return{html:r,page:"label",slot:"label",...e&&e.send==="printer"?{usePrinterPage:!0}:e?{pageMm:t(e)}:{}}}const s=(r,e)=>a("print:html",l(r,e));export{l,s as p};
