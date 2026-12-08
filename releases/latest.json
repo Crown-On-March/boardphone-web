@@ -1,11 +1,11 @@
 {
-  "version": "2.6.0",
-  "file": "app-2.6.0.asar.gz",
-  "sha256": "8222c77e1a9a195424761fffa21582a3e55fcacbd56bc63d9ee5cc0c0165a78b",
-  "size": 51430229,
+  "version": "2.6.1",
+  "file": "app-2.6.1.asar.gz",
+  "sha256": "d35e628b113f828da9a86f51ed70741eff9fab7648f8790a60a7e300a1c2fb8a",
+  "size": 53138952,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "تعديل اسم قيم الأنواع، وصف المنتج ومميزاته، الكاشير يوافق على الدعم برمزه، أجرة الصيانة في البيع، سؤال التقييم «نعم» مسبقاً، وواتساب العميل يفتح بعد البيع مباشرة",
-  "released_at": "2026-12-07T22:58:21.796Z",
-  "sig": "r+JsNv4C38SP4NMzN56I6AgDySxXPK+ORJEtqJnbdE+UnmH9TsF4GTI4XaGuCYTF/+6ShAatXXOsKLtMzFx4Bg=="
+  "notes": "اسم المنتج مع الماركة «الاسم، الماركة» في البحث والبيع والسلة والإيصال وواتساب، ونقل المنتجات إلى قسم آخر من عرض التفاصيل (Ctrl+M) مع التراجع",
+  "released_at": "2026-12-08T00:44:17.762Z",
+  "sig": "6VRyop22hyYQKviugKERoDhRkVlrEFtWLSMSKxwnliC976KwtxAEsfvM77dX0EIWc+1Ow6gmDQ6QLp8izLjpCQ=="
 }
