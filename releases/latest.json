@@ -1,11 +1,11 @@
 {
-  "version": "3.0.1",
-  "file": "app-3.0.1.asar.gz",
-  "sha256": "ed96d1d8983f7da617f92703125e13a5f08ac777d89d491c00b27977663043bd",
-  "size": 47533849,
+  "version": "3.0.2",
+  "file": "app-3.0.2.asar.gz",
+  "sha256": "7e2b7f8a3881fc36a0a854a02ae814733587f7de405fe07b9039da893d0cd3d4",
+  "size": 47534059,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "قراءة ملصقات الباركود من البرنامج القديم بدون حذف آخر رقم · Old program barcode labels scan without deleting the last digit",
-  "released_at": "2026-12-09T15:55:08.168Z",
-  "sig": "Nw6ArC3pewlBnwsQmScDYCqC5O2BFgQv8X+LYP1QPC8WyOdXlQCRomQNhptq+DlBvzIK5IVtjVFBDAX8FffmCA=="
+  "notes": "ملصقات البرنامج القديم: الباركود الذي فيه رقم زائد في آخره يجد المنتج · Old program labels with one extra digit at the end now find the product",
+  "released_at": "2026-12-09T16:41:39.425Z",
+  "sig": "XPrqLtLW9JAHfcCYexrZwz3K42HFAun0/N6ZIvCPbkoa1BWX0DkBgBFfJXYwpOAA6WSg6gy/ao/gSUQq1bitBA=="
 }

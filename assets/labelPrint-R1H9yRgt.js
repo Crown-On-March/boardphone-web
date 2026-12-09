@@ -1,0 +1,1 @@
+import{a}from"./v310-photocrop-B_d9A7z1.js";import{f7 as t}from"./invoice-send-XxWAYq8Z.js";function l(r,e){return{html:r,page:"label",slot:"label",...e&&e.send==="printer"?{usePrinterPage:!0}:e?{pageMm:t(e)}:{}}}const s=(r,e)=>a("print:html",l(r,e));export{l,s as p};
