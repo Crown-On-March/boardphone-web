@@ -1,11 +1,11 @@
 {
-  "version": "3.0.0",
-  "file": "app-3.0.0.asar.gz",
-  "sha256": "94759f2b5811c3e9c148c14093c5fcb7c1bb9cbffbaf93577c43c326ee1ffb08",
-  "size": 47532188,
+  "version": "3.0.1",
+  "file": "app-3.0.1.asar.gz",
+  "sha256": "ed96d1d8983f7da617f92703125e13a5f08ac777d89d491c00b27977663043bd",
+  "size": 47533849,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "أسعار العروض ومطبوعاتها، نقاط الولاء، قسم الفريق والتقويم، قص الصور، شريط ثابت في مصمم الإيصالات · Offer prices and sale prints, loyalty points, Team section and calendar, photo crop, fixed receipt designer bar",
-  "released_at": "2026-12-09T11:51:05.973Z",
-  "sig": "m++z3AJmYhNZD75x4DOozyhqNyCw5E1zjgWbZsCBRi+QnTSVSOvnxJzeBnCh8/P4qv/wZrkdmFdJtaHJMFDYDQ=="
+  "notes": "قراءة ملصقات الباركود من البرنامج القديم بدون حذف آخر رقم · Old program barcode labels scan without deleting the last digit",
+  "released_at": "2026-12-09T15:55:08.168Z",
+  "sig": "Nw6ArC3pewlBnwsQmScDYCqC5O2BFgQv8X+LYP1QPC8WyOdXlQCRomQNhptq+DlBvzIK5IVtjVFBDAX8FffmCA=="
 }
