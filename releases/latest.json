@@ -1,11 +1,11 @@
 {
-  "version": "2.8.1",
-  "file": "app-2.8.1.asar.gz",
-  "sha256": "2b4fcefe0427fbcade3a831411c175a0a45c3004fde3ee5f33011c53855d3e32",
-  "size": 45077203,
+  "version": "3.0.0",
+  "file": "app-3.0.0.asar.gz",
+  "sha256": "94759f2b5811c3e9c148c14093c5fcb7c1bb9cbffbaf93577c43c326ee1ffb08",
+  "size": 47532188,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "إصلاح قارئ فواتير الشراء المجاني (كان إرفاق صورة يوقف البرنامج) · Free purchase invoice reader fixed (attaching a photo stopped the app)",
-  "released_at": "2026-12-08T15:36:53.536Z",
-  "sig": "9hSTRwuNIyA26MQJfN2DcAElauomzc0pCg82+LS9qG6iUjr7jaH/8sQkvTmXSQPOTxIGZn0Ttj/xCbNDOcfJCA=="
+  "notes": "أسعار العروض ومطبوعاتها، نقاط الولاء، قسم الفريق والتقويم، قص الصور، شريط ثابت في مصمم الإيصالات · Offer prices and sale prints, loyalty points, Team section and calendar, photo crop, fixed receipt designer bar",
+  "released_at": "2026-12-09T11:51:05.973Z",
+  "sig": "m++z3AJmYhNZD75x4DOozyhqNyCw5E1zjgWbZsCBRi+QnTSVSOvnxJzeBnCh8/P4qv/wZrkdmFdJtaHJMFDYDQ=="
 }
