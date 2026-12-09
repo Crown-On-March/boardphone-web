@@ -1,11 +1,11 @@
 {
-  "version": "3.0.2",
-  "file": "app-3.0.2.asar.gz",
-  "sha256": "7e2b7f8a3881fc36a0a854a02ae814733587f7de405fe07b9039da893d0cd3d4",
-  "size": 47534059,
+  "version": "3.0.3",
+  "file": "app-3.0.3.asar.gz",
+  "sha256": "7a33010115be662bf1ab14b205be918478f4729da30d0a04e2c8298a6144e784",
+  "size": 47538467,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "ملصقات البرنامج القديم: الباركود الذي فيه رقم زائد في آخره يجد المنتج · Old program labels with one extra digit at the end now find the product",
-  "released_at": "2026-12-09T16:41:39.425Z",
-  "sig": "XPrqLtLW9JAHfcCYexrZwz3K42HFAun0/N6ZIvCPbkoa1BWX0DkBgBFfJXYwpOAA6WSg6gy/ao/gSUQq1bitBA=="
+  "notes": "تعديل المنتج الرئيسي وأنواعه في نافذة واحدة · Edit a main product and its sub products in one window",
+  "released_at": "2026-12-09T18:28:01.245Z",
+  "sig": "g0RRI64EOSCUJF0Nb4JrXZ1YSXsGy3O2CycdIxlUN4v6iWgmGBa1GvNbiO8g7DNh5jMdCOChKoX9TRhO+/p7AA=="
 }
