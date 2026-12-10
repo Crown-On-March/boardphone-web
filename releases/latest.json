@@ -1,11 +1,11 @@
 {
-  "version": "3.3.0",
-  "file": "app-3.3.0.asar.gz",
-  "sha256": "6a982524021bf50b3eeaf6a1a69255ef8af45b62964d799f4f194776e0734889",
-  "size": 44088181,
+  "version": "3.3.1",
+  "file": "app-3.3.1.asar.gz",
+  "sha256": "75410fdddefd87f6dcdf5b56b2249b00e3cd8638a28c28c9e0e1488dbc915dbd",
+  "size": 44088090,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "نافذة المنتج بخمسة أقسام، ملصقات الرفوف (الممر والصف) وملصق موقع المنتج، شريط الفاتورة داخل الشريط العلوي في F وG، قوالب موديلات الأجهزة، البيع بالجملة، الفروع ونقل المخزون، الماركة بعد اسم المنتج في السلة · Product window in 5 parts, shelf labels (aisle/row) + product location label, invoice bar in the ribbon (F/G), device model templates, wholesale selling, branches + stock transfers, brand after the name in the cart",
-  "released_at": "2026-12-10T15:01:52.954Z",
-  "sig": "9umilM2Lz3NzpwcAiWRZ/GrrZdByJ0BdAc77zHXRvlMOjj2K7vIfQ4XUanBb4ZJ/mioUfVCxudhF0lCOksP5BA=="
+  "notes": "حاسبة التقسيط: المبلغ المكتوب صار واضحاً، وزر «طي / فتح» في لوحة اللمس صار واضحاً · Instalment calculator: the typed amount is now easy to read; the touch board «Fold / Open» button is clear",
+  "released_at": "2026-12-10T21:50:12.143Z",
+  "sig": "KFkQHDdDpUwvdu4MYO9fHMbm2OyK9Z+6R4s8mZMmwaXDIdyFBOrIqoMQxHSO4XgLiaV5RnIhjjFnjNAKPwEGDw=="
 }
