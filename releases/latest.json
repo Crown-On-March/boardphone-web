@@ -1,11 +1,11 @@
 {
-  "version": "3.0.3",
-  "file": "app-3.0.3.asar.gz",
-  "sha256": "7a33010115be662bf1ab14b205be918478f4729da30d0a04e2c8298a6144e784",
-  "size": 47538467,
+  "version": "3.1.0",
+  "file": "app-3.1.0.asar.gz",
+  "sha256": "cc8c20b41d7478d50a6b5f2fefde05fbff677637ca1812b2bb00fde421a34402",
+  "size": 49916611,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "تعديل المنتج الرئيسي وأنواعه في نافذة واحدة · Edit a main product and its sub products in one window",
-  "released_at": "2026-12-09T18:28:01.245Z",
-  "sig": "g0RRI64EOSCUJF0Nb4JrXZ1YSXsGy3O2CycdIxlUN4v6iWgmGBa1GvNbiO8g7DNh5jMdCOChKoX9TRhO+/p7AA=="
+  "notes": "شريط الصفحات المفتوحة، حاسبة التقسيط، سجل المنتجات، الخروج من كل الأجهزة، قوالب أدوار كاملة، التصوير من شاشة البيع، أشكال البيع E/F/G · Open pages bar, instalment calculator, product history, sign out from all devices, full role templates, photos from the sale screen, sale layouts E/F/G",
+  "released_at": "2026-12-09T23:41:54.015Z",
+  "sig": "t9fsBeEwrnPnXD2DQez7scS4DTgUiSBl7/GgeIem6SYZ8NfOLF8JuZiCPcO1V4je8XttZmLZ0fpagy6JvhR2CA=="
 }
