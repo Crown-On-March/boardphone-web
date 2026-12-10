@@ -1,11 +1,11 @@
 {
-  "version": "3.2.1",
-  "file": "app-3.2.1.asar.gz",
-  "sha256": "c714518a9960ccb3a9b70a69ef31f5e9804e6b77e60ac258a4e74c3de3f6fe01",
-  "size": 42652943,
+  "version": "3.3.0",
+  "file": "app-3.3.0.asar.gz",
+  "sha256": "6a982524021bf50b3eeaf6a1a69255ef8af45b62964d799f4f194776e0734889",
+  "size": 44088181,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "أزرار الدفع في الشريط العلوي في أشكال البيع F وG (3 خيارات في الإعدادات)، زر «تحويل» يُخفى بمفتاح، إصلاح ألوان الجدول في الوضع الداكن · Pay buttons in the top bar in sale layouts F and G (3 choices in Settings), «Transfer» button behind a switch, dark mode table rows fix",
-  "released_at": "2026-12-10T03:46:44.715Z",
-  "sig": "HeTzOJukmfp+LeZjN7OGb+cV8S07YkcdU0e6kIfT2ltqBplsWNsUb/SiaSfdZwkbHtg6T+0Cw+9ijEiyWbW3Ag=="
+  "notes": "نافذة المنتج بخمسة أقسام، ملصقات الرفوف (الممر والصف) وملصق موقع المنتج، شريط الفاتورة داخل الشريط العلوي في F وG، قوالب موديلات الأجهزة، البيع بالجملة، الفروع ونقل المخزون، الماركة بعد اسم المنتج في السلة · Product window in 5 parts, shelf labels (aisle/row) + product location label, invoice bar in the ribbon (F/G), device model templates, wholesale selling, branches + stock transfers, brand after the name in the cart",
+  "released_at": "2026-12-10T15:01:52.954Z",
+  "sig": "9umilM2Lz3NzpwcAiWRZ/GrrZdByJ0BdAc77zHXRvlMOjj2K7vIfQ4XUanBb4ZJ/mioUfVCxudhF0lCOksP5BA=="
 }
