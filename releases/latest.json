@@ -1,11 +1,11 @@
 {
-  "version": "3.2.0",
-  "file": "app-3.2.0.asar.gz",
-  "sha256": "00244801b665946ab9f5e6c9d1c7baeafe047714a90bdd7883134aae1b00c927",
-  "size": 42587162,
+  "version": "3.2.1",
+  "file": "app-3.2.1.asar.gz",
+  "sha256": "c714518a9960ccb3a9b70a69ef31f5e9804e6b77e60ac258a4e74c3de3f6fe01",
+  "size": 42652943,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "طلب قطع الصيانة من المورد، صفحة متابعة العميل بأربع خطوات ورابط واحد، أزرار «العرض» في الشريط العلوي، صفحة واحدة لبيانات المحل والضريبة والشعار، لوحة اللمس في أشكال البيع E/F/G · Repair parts ordering from suppliers, customer page in 4 steps with one link, «View» tiles in the ribbon, one page for shop details, tax and logo, touch board fix in sale layouts E/F/G",
-  "released_at": "2026-12-10T02:34:01.203Z",
-  "sig": "XJpKk6UfB41S0sebJbS3/ekQPCps5/0jVcKMKzKlhKc5WTlAexkTUAWm8vWtWtX6Bw0cvpeCx25wVOurMdfyCA=="
+  "notes": "أزرار الدفع في الشريط العلوي في أشكال البيع F وG (3 خيارات في الإعدادات)، زر «تحويل» يُخفى بمفتاح، إصلاح ألوان الجدول في الوضع الداكن · Pay buttons in the top bar in sale layouts F and G (3 choices in Settings), «Transfer» button behind a switch, dark mode table rows fix",
+  "released_at": "2026-12-10T03:46:44.715Z",
+  "sig": "HeTzOJukmfp+LeZjN7OGb+cV8S07YkcdU0e6kIfT2ltqBplsWNsUb/SiaSfdZwkbHtg6T+0Cw+9ijEiyWbW3Ag=="
 }
