@@ -1,11 +1,11 @@
 {
-  "version": "3.1.0",
-  "file": "app-3.1.0.asar.gz",
-  "sha256": "cc8c20b41d7478d50a6b5f2fefde05fbff677637ca1812b2bb00fde421a34402",
-  "size": 49916611,
+  "version": "3.2.0",
+  "file": "app-3.2.0.asar.gz",
+  "sha256": "00244801b665946ab9f5e6c9d1c7baeafe047714a90bdd7883134aae1b00c927",
+  "size": 42587162,
   "electron": "44.11.6",
   "min_bundled": "1.1.0",
-  "notes": "شريط الصفحات المفتوحة، حاسبة التقسيط، سجل المنتجات، الخروج من كل الأجهزة، قوالب أدوار كاملة، التصوير من شاشة البيع، أشكال البيع E/F/G · Open pages bar, instalment calculator, product history, sign out from all devices, full role templates, photos from the sale screen, sale layouts E/F/G",
-  "released_at": "2026-12-09T23:41:54.015Z",
-  "sig": "t9fsBeEwrnPnXD2DQez7scS4DTgUiSBl7/GgeIem6SYZ8NfOLF8JuZiCPcO1V4je8XttZmLZ0fpagy6JvhR2CA=="
+  "notes": "طلب قطع الصيانة من المورد، صفحة متابعة العميل بأربع خطوات ورابط واحد، أزرار «العرض» في الشريط العلوي، صفحة واحدة لبيانات المحل والضريبة والشعار، لوحة اللمس في أشكال البيع E/F/G · Repair parts ordering from suppliers, customer page in 4 steps with one link, «View» tiles in the ribbon, one page for shop details, tax and logo, touch board fix in sale layouts E/F/G",
+  "released_at": "2026-12-10T02:34:01.203Z",
+  "sig": "XJpKk6UfB41S0sebJbS3/ekQPCps5/0jVcKMKzKlhKc5WTlAexkTUAWm8vWtWtX6Bw0cvpeCx25wVOurMdfyCA=="
 }
