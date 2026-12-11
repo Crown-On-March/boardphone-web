@@ -1,11 +1,11 @@
 {
-  "version": "3.4.0",
-  "file": "app-3.4.0.asar.gz",
-  "sha256": "8d242bbfd6a7e348db922929210cb3b1124dd5238dfdf117003ea001c05b3b06",
-  "size": 45759124,
+  "version": "3.4.1",
+  "file": "app-3.4.1.asar.gz",
+  "sha256": "9bde26b0f773f9a88c577ce4c89197ee1a74fc73f601fae664422d2537092261",
+  "size": 45763079,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "الملاحظات، المخزون حسب سرعة البيع، مصمم المطبوعات، إعداد أول تشغيل وجولة، الصفحات تبقى كما تركتها، رمز الريال، حماية أقوى، وغيرها · Notes, stock by sales speed, print designer, first-run setup and tour, pages stay as you left them, riyal sign, stronger protection and more",
-  "released_at": "2026-12-11T03:03:06.772Z",
-  "sig": "/DSw7EolDzr3GpWFYRRpRi3cA6fKhzVhG8ZDoBNwH3j8ANLNg8zngStrVfpca9jojPV9Kqs8zm3UDChxQyapCQ=="
+  "notes": "إصلاح نافذة المنتج: زر الحفظ لا يختفي تحت الشريط السفلي، قص الصورة الحالية يعمل، زر قص واحد فقط · Product window fix: Save no longer hidden under the bottom bar, cropping the current photo works, one crop button only",
+  "released_at": "2026-12-11T04:09:14.307Z",
+  "sig": "h0LixYmMnbCPmPxI2R7TfXEncavuKnrg7UMGQsZvVy9ezjADIv+ENZrofzNQV8aU5oQ+EssuwSHEV0+M2r8eBw=="
 }
