@@ -1,11 +1,11 @@
 {
-  "version": "3.4.3",
-  "file": "app-3.4.3.asar.gz",
-  "sha256": "3e06ea5b9032b39b1ec759550a4f7fc8610b34116c31fd2927ef224961f3b838",
-  "size": 45846707,
+  "version": "3.4.4",
+  "file": "app-3.4.4.asar.gz",
+  "sha256": "b104db779b80c8ed5fde1764d7de86b0bcec2712b654481c89458034bdaaee53",
+  "size": 45970752,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "إصلاح «حفظ الكل» في الإعدادات (القالب غير صالح) · Fix Settings «Save all» (Invalid template)",
-  "released_at": "2026-12-11T04:42:52.287Z",
-  "sig": "c0pkFMIH/H/p/ueZTD36sty37qBzD0fVXaxi68ixsMXNPpFlF7leiNWOml6sLcWF2IZC6GLYsbOr6f92YzIdBw=="
+  "notes": "ماركة واحدة في عدة أقسام (مثل STC في الاتصالات والشرائح وبطاقات الشحن) · One brand in several categories",
+  "released_at": "2026-12-11T11:46:11.331Z",
+  "sig": "QR1LF3SVFAJldASGmr2w3yWOXRfW/vUXM8cfN6B7Xt/q/Iu6aYzYIH/IhCD7h+Hf+HweSBEcB0XguIJKkaSkBQ=="
 }
