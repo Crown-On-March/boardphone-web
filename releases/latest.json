@@ -1,11 +1,11 @@
 {
-  "version": "3.3.1",
-  "file": "app-3.3.1.asar.gz",
-  "sha256": "75410fdddefd87f6dcdf5b56b2249b00e3cd8638a28c28c9e0e1488dbc915dbd",
-  "size": 44088090,
-  "electron": "44.11.6",
+  "version": "3.4.0",
+  "file": "app-3.4.0.asar.gz",
+  "sha256": "8d242bbfd6a7e348db922929210cb3b1124dd5238dfdf117003ea001c05b3b06",
+  "size": 45759124,
+  "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "حاسبة التقسيط: المبلغ المكتوب صار واضحاً، وزر «طي / فتح» في لوحة اللمس صار واضحاً · Instalment calculator: the typed amount is now easy to read; the touch board «Fold / Open» button is clear",
-  "released_at": "2026-12-10T21:50:12.143Z",
-  "sig": "KFkQHDdDpUwvdu4MYO9fHMbm2OyK9Z+6R4s8mZMmwaXDIdyFBOrIqoMQxHSO4XgLiaV5RnIhjjFnjNAKPwEGDw=="
+  "notes": "الملاحظات، المخزون حسب سرعة البيع، مصمم المطبوعات، إعداد أول تشغيل وجولة، الصفحات تبقى كما تركتها، رمز الريال، حماية أقوى، وغيرها · Notes, stock by sales speed, print designer, first-run setup and tour, pages stay as you left them, riyal sign, stronger protection and more",
+  "released_at": "2026-12-11T03:03:06.772Z",
+  "sig": "/DSw7EolDzr3GpWFYRRpRi3cA6fKhzVhG8ZDoBNwH3j8ANLNg8zngStrVfpca9jojPV9Kqs8zm3UDChxQyapCQ=="
 }
