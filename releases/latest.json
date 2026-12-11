@@ -1,11 +1,11 @@
 {
-  "version": "3.4.1",
-  "file": "app-3.4.1.asar.gz",
-  "sha256": "9bde26b0f773f9a88c577ce4c89197ee1a74fc73f601fae664422d2537092261",
-  "size": 45763079,
+  "version": "3.4.2",
+  "file": "app-3.4.2.asar.gz",
+  "sha256": "5e5b844c1872b5f31616d2426ba7b6d90e124b96024c20d0c59a2b6cbbf5bc25",
+  "size": 45846636,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "إصلاح نافذة المنتج: زر الحفظ لا يختفي تحت الشريط السفلي، قص الصورة الحالية يعمل، زر قص واحد فقط · Product window fix: Save no longer hidden under the bottom bar, cropping the current photo works, one crop button only",
-  "released_at": "2026-12-11T04:09:14.307Z",
-  "sig": "h0LixYmMnbCPmPxI2R7TfXEncavuKnrg7UMGQsZvVy9ezjADIv+ENZrofzNQV8aU5oQ+EssuwSHEV0+M2r8eBw=="
+  "notes": "أدوات الألوان للأقسام والماركات: 💧 خذ اللون من الشعار، 🎨 منتقي الألوان، ✨ خلفية الشعار تلقائياً · Colour tools for categories and brands: 💧 take a colour from the logo, 🎨 colour picker, ✨ automatic logo background",
+  "released_at": "2026-12-11T04:36:05.453Z",
+  "sig": "8aH1URpd9g6Wnjzs36YVSTUz0ZQEsUIZuANudBT+YljRi6gziiDwNRQPZB6vd3y+BOLzUmYzTbDC/9doI45XBA=="
 }
