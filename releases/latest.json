@@ -1,11 +1,11 @@
 {
-  "version": "3.4.2",
-  "file": "app-3.4.2.asar.gz",
-  "sha256": "5e5b844c1872b5f31616d2426ba7b6d90e124b96024c20d0c59a2b6cbbf5bc25",
-  "size": 45846636,
+  "version": "3.4.3",
+  "file": "app-3.4.3.asar.gz",
+  "sha256": "3e06ea5b9032b39b1ec759550a4f7fc8610b34116c31fd2927ef224961f3b838",
+  "size": 45846707,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "أدوات الألوان للأقسام والماركات: 💧 خذ اللون من الشعار، 🎨 منتقي الألوان، ✨ خلفية الشعار تلقائياً · Colour tools for categories and brands: 💧 take a colour from the logo, 🎨 colour picker, ✨ automatic logo background",
-  "released_at": "2026-12-11T04:36:05.453Z",
-  "sig": "8aH1URpd9g6Wnjzs36YVSTUz0ZQEsUIZuANudBT+YljRi6gziiDwNRQPZB6vd3y+BOLzUmYzTbDC/9doI45XBA=="
+  "notes": "إصلاح «حفظ الكل» في الإعدادات (القالب غير صالح) · Fix Settings «Save all» (Invalid template)",
+  "released_at": "2026-12-11T04:42:52.287Z",
+  "sig": "c0pkFMIH/H/p/ueZTD36sty37qBzD0fVXaxi68ixsMXNPpFlF7leiNWOml6sLcWF2IZC6GLYsbOr6f92YzIdBw=="
 }
