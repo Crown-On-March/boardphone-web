@@ -1,11 +1,11 @@
 {
-  "version": "3.4.4",
-  "file": "app-3.4.4.asar.gz",
-  "sha256": "b104db779b80c8ed5fde1764d7de86b0bcec2712b654481c89458034bdaaee53",
-  "size": 45970752,
+  "version": "3.5.0",
+  "file": "app-3.5.0.asar.gz",
+  "sha256": "f921526fe5ff19b5ec386beeafc1a16f9bf799e81da43c9d4807c866dec2fed5",
+  "size": 46668690,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "ماركة واحدة في عدة أقسام (مثل STC في الاتصالات والشرائح وبطاقات الشحن) · One brand in several categories",
-  "released_at": "2026-12-11T11:46:11.331Z",
-  "sig": "QR1LF3SVFAJldASGmr2w3yWOXRfW/vUXM8cfN6B7Xt/q/Iu6aYzYIH/IhCD7h+Hf+HweSBEcB0XguIJKkaSkBQ=="
+  "notes": "Mac look: sign-in, dock, page toolbars, sale layout H, scan bar, Products, Contacts, Settings, all pages",
+  "released_at": "2026-12-12T06:59:11.671Z",
+  "sig": "9UMmLYU0rQZ5VqKBSNPBMNT2GeXyt8qOgy4fD2L8jFKLOI9UiBcVJDdVeTlOUG7jH8aQwlZH2LDTGs7lQOXQBg=="
 }
