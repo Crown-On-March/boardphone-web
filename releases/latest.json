@@ -1,11 +1,11 @@
 {
-  "version": "3.5.1",
-  "file": "app-3.5.1.asar.gz",
-  "sha256": "da250c34588c12d0a1050cade958857c40c5803f01ef0b25638c72b885565916",
-  "size": 46668860,
+  "version": "3.6.0",
+  "file": "app-3.6.0.asar.gz",
+  "sha256": "c75016fa51f5f28d0f32ff0fb6a152e78f11196fe9a10e7a620f1c9fe8c1e5ed",
+  "size": 47091077,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "Fixes: the sale page design chosen in Settings now shows; windows stop above the dock",
-  "released_at": "2026-12-12T08:41:13.639Z",
-  "sig": "9s/HsSbkpgbql9V4tLR37oxgI3FAN4H1p9fPPjCEUdwsP0nhhm+t+kqUf/ZgRPYHP7bfhph6U/ZH1C1aR5bICw=="
+  "notes": "3.6: الشريط على يسار أو يمين الشاشة، الشريط يتنحى عند فتح نافذة، لغة لوحة المفاتيح حسب الخانة والتدقيق الإملائي، الخانات الإلزامية للمنتج، تنبيه الماركات المتشابهة، كل الصفحات تناسب شاشة 27 بوصة",
+  "released_at": "2026-12-12T13:03:08.622Z",
+  "sig": "YxT/heJctGdf6l0JpjT1bNyap/JhBA662ZwD8p+hz1EToLJN/E0upDYNkLLxkCuK+KNmUn3rocmkgPlntUOQCg=="
 }
