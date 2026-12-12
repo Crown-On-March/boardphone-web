@@ -1,11 +1,11 @@
 {
-  "version": "3.5.0",
-  "file": "app-3.5.0.asar.gz",
-  "sha256": "f921526fe5ff19b5ec386beeafc1a16f9bf799e81da43c9d4807c866dec2fed5",
-  "size": 46668690,
+  "version": "3.5.1",
+  "file": "app-3.5.1.asar.gz",
+  "sha256": "da250c34588c12d0a1050cade958857c40c5803f01ef0b25638c72b885565916",
+  "size": 46668860,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "Mac look: sign-in, dock, page toolbars, sale layout H, scan bar, Products, Contacts, Settings, all pages",
-  "released_at": "2026-12-12T06:59:11.671Z",
-  "sig": "9UMmLYU0rQZ5VqKBSNPBMNT2GeXyt8qOgy4fD2L8jFKLOI9UiBcVJDdVeTlOUG7jH8aQwlZH2LDTGs7lQOXQBg=="
+  "notes": "Fixes: the sale page design chosen in Settings now shows; windows stop above the dock",
+  "released_at": "2026-12-12T08:41:13.639Z",
+  "sig": "9s/HsSbkpgbql9V4tLR37oxgI3FAN4H1p9fPPjCEUdwsP0nhhm+t+kqUf/ZgRPYHP7bfhph6U/ZH1C1aR5bICw=="
 }
