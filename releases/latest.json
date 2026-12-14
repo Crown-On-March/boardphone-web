@@ -1,11 +1,11 @@
 {
-  "version": "3.8.1",
-  "file": "app-3.8.1.asar.gz",
-  "sha256": "db89f584062643a9d236f871e1dce122853bce1219bab6c1beda46491598ff92",
-  "size": 43319105,
+  "version": "3.8.2",
+  "file": "app-3.8.2.asar.gz",
+  "sha256": "aa2af4a56d3c292a7744582efcc88574dc2853be21b153c7b334792f0b916bc1",
+  "size": 43319656,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "3.8.1: «الجرد» الجديد (قارئ الكمبيوتر والجوال، حفظ تلقائي، قائمة لم يُعدّ بعد، ملخص الحفظ)، مربع «اليوم» في شاشة البيع، تذكير إقفال اليوم 10:55 مساءً، ودليل الاستخدام بصور جديدة",
-  "released_at": "2026-12-14T04:48:27.834Z",
-  "sig": "aOugDx15jCbhDVnGH+2sOsl3hMJJYgduBNmo5KQ6J4+hlm8qszlAvokmmoD1WU7b5t3SgEBcJJZ8tmV2YM3UDg=="
+  "notes": "3.8.2: إصلاح زر التحديث: نافذة «تحديث جاهز» تظهر الآن فوق الشريط السفلي وزر «إعادة التشغيل الآن» يعمل",
+  "released_at": "2026-12-14T15:21:16.316Z",
+  "sig": "ukUgnBeTMaZLP+UkaLod5C0tePgw7V8g8jWkr14hBOpvdqqKBhhrbZ+carMeqFRVctNhueRRlJUKn31aeHhxDQ=="
 }
