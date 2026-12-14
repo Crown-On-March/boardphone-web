@@ -1,11 +1,11 @@
 {
-  "version": "3.6.0",
-  "file": "app-3.6.0.asar.gz",
-  "sha256": "c75016fa51f5f28d0f32ff0fb6a152e78f11196fe9a10e7a620f1c9fe8c1e5ed",
-  "size": 47091077,
+  "version": "3.7.0",
+  "file": "app-3.7.0.asar.gz",
+  "sha256": "a6881059ea5198f97e39f45882d2dbdc0eb38f50a30ac8aef41686512adbdb1c",
+  "size": 47516157,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "3.6: الشريط على يسار أو يمين الشاشة، الشريط يتنحى عند فتح نافذة، لغة لوحة المفاتيح حسب الخانة والتدقيق الإملائي، الخانات الإلزامية للمنتج، تنبيه الماركات المتشابهة، كل الصفحات تناسب شاشة 27 بوصة",
-  "released_at": "2026-12-12T13:03:08.622Z",
-  "sig": "YxT/heJctGdf6l0JpjT1bNyap/JhBA662ZwD8p+hz1EToLJN/E0upDYNkLLxkCuK+KNmUn3rocmkgPlntUOQCg=="
+  "notes": "3.7: «الأدوات والنظام» يفتح الإعدادات والعناوين مطوية، المستشار الذكي للعلامات والأقسام والموظفين، نافذة التاج بأيقونات وتخصيص ترتيب الشريط، النوافذ المنبثقة الموحدة ومربع السؤال بشكل الماك",
+  "released_at": "2026-12-14T00:41:24.608Z",
+  "sig": "OhyWUdCwwLFQs5PjTmI70ombtJs8BVnzQFe4fQopjk+yAX3lci5LiPnDaNUNM56i37SfM/GPBE7n5V30TOL9CQ=="
 }
