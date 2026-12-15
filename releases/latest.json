@@ -1,11 +1,11 @@
 {
-  "version": "3.9.1",
-  "file": "app-3.9.1.asar.gz",
-  "sha256": "7bbdedbd27fa46770233e289105941b71d171c20fd01b00ed705043006545042",
-  "size": 44699661,
+  "version": "3.9.2",
+  "file": "app-3.9.2.asar.gz",
+  "sha256": "603095a12094cd668223791e1b68bb3263c9e9733ef5aceafd774fe3ee9489f2",
+  "size": 44981611,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "إشعار منبثق عند مسح المنتج مع صوت واضح (9 أصوات، فقاعة صاعدة افتراضياً) ومستوى صوت المسح",
-  "released_at": "2026-12-15T10:44:19.205Z",
-  "sig": "NA7sscyxK2IT+3dcgAuAStgI9ZRUbBiNa5SQ8wWtwA5cq+vxy2qUdiMhOCCpLUu1E7UzW7FgidIj5GaVVKtTBw=="
+  "notes": "ملاحظات بشكل احترافي: عرض مقسوم، شريط أدوات أعلى الورقة، وشريط جانبي لخصائص الملاحظة، وحفظ تلقائي",
+  "released_at": "2026-12-15T11:54:29.497Z",
+  "sig": "sm94lXWnDMO3O5DGWmwmQEQjNXlaSxts4TaqS7Oriflf2nxeVh6V0g0zzx0XsfQ4qjLtO6QT/xEA3MXlKT7MCg=="
 }
