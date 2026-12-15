@@ -1,11 +1,11 @@
 {
-  "version": "3.9.0",
-  "file": "app-3.9.0.asar.gz",
-  "sha256": "19fb947238c83fb4205837117087508aed1eba865e02b5c252f659201516e2ee",
-  "size": 44390196,
+  "version": "3.9.1",
+  "file": "app-3.9.1.asar.gz",
+  "sha256": "7bbdedbd27fa46770233e289105941b71d171c20fd01b00ed705043006545042",
+  "size": 44699661,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "3.9: ربط الصيانة بأقسام المنتجات واقتراح قطع الجهاز عند الاستلام، نغمة ماريمبا للدخول والخروج بدل الصوت وصوت لكل نافذة منبثقة، وخانة الجودة (أصلي / تجاري)",
-  "released_at": "2026-12-15T10:02:38.218Z",
-  "sig": "/yhqakJZAMoEZ1qYlPQ0sKIBDFjP+jcRowL0bzn4WMlNtAe/QpKsoNtmJvJGX4D7OqTKDz44ZdhzznpAayfwCg=="
+  "notes": "إشعار منبثق عند مسح المنتج مع صوت واضح (9 أصوات، فقاعة صاعدة افتراضياً) ومستوى صوت المسح",
+  "released_at": "2026-12-15T10:44:19.205Z",
+  "sig": "NA7sscyxK2IT+3dcgAuAStgI9ZRUbBiNa5SQ8wWtwA5cq+vxy2qUdiMhOCCpLUu1E7UzW7FgidIj5GaVVKtTBw=="
 }
