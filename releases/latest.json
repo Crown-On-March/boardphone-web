@@ -1,11 +1,11 @@
 {
-  "version": "3.8.2",
-  "file": "app-3.8.2.asar.gz",
-  "sha256": "aa2af4a56d3c292a7744582efcc88574dc2853be21b153c7b334792f0b916bc1",
-  "size": 43319656,
+  "version": "3.9.0",
+  "file": "app-3.9.0.asar.gz",
+  "sha256": "19fb947238c83fb4205837117087508aed1eba865e02b5c252f659201516e2ee",
+  "size": 44390196,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "3.8.2: إصلاح زر التحديث: نافذة «تحديث جاهز» تظهر الآن فوق الشريط السفلي وزر «إعادة التشغيل الآن» يعمل",
-  "released_at": "2026-12-14T15:21:16.316Z",
-  "sig": "ukUgnBeTMaZLP+UkaLod5C0tePgw7V8g8jWkr14hBOpvdqqKBhhrbZ+carMeqFRVctNhueRRlJUKn31aeHhxDQ=="
+  "notes": "3.9: ربط الصيانة بأقسام المنتجات واقتراح قطع الجهاز عند الاستلام، نغمة ماريمبا للدخول والخروج بدل الصوت وصوت لكل نافذة منبثقة، وخانة الجودة (أصلي / تجاري)",
+  "released_at": "2026-12-15T10:02:38.218Z",
+  "sig": "/yhqakJZAMoEZ1qYlPQ0sKIBDFjP+jcRowL0bzn4WMlNtAe/QpKsoNtmJvJGX4D7OqTKDz44ZdhzznpAayfwCg=="
 }
