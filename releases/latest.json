@@ -1,11 +1,11 @@
 {
   "version": "3.10.0",
   "file": "app-3.10.0.asar.gz",
-  "sha256": "a047b5328bedd11f750b31ce653192d8d299f4db2c31ab206c59c17f287d7f83",
-  "size": 46477283,
+  "sha256": "d19f2176ec53f8289c35e361342bd4bd629a90ff2f2645181ba90a3f4f36b7cc",
+  "size": 46481098,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
   "notes": "3.10: أداء الفريق وتقييم العملاء والمكافآت والأهداف، الموظفون في جهات الاتصال، اختيار الفني من الموظفين، مرفقات الملاحظات، أزرار النوافذ",
-  "released_at": "2026-12-15T14:02:23.583Z",
-  "sig": "7OGanF3HVScB9/11p8dS4EzS6OLRbvBb0t4ZHeSBfkqxlnlgKAlO5wDF5svMBFZN2EEm0F9VhUnRo4r5stRFCQ=="
+  "released_at": "2026-12-15T16:58:34.203Z",
+  "sig": "7aXEDG13AF6vzi3MP62oD+GLT1sGRLTgTJjki9xaZWIKsfPtx271Ycq4t9CDxSpsb7IKOk4Nq/gilZF0nEgRBg=="
 }
