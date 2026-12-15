@@ -1,11 +1,11 @@
 {
-  "version": "3.9.2",
-  "file": "app-3.9.2.asar.gz",
-  "sha256": "603095a12094cd668223791e1b68bb3263c9e9733ef5aceafd774fe3ee9489f2",
-  "size": 44981611,
+  "version": "3.10.0",
+  "file": "app-3.10.0.asar.gz",
+  "sha256": "a047b5328bedd11f750b31ce653192d8d299f4db2c31ab206c59c17f287d7f83",
+  "size": 46477283,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "ملاحظات بشكل احترافي: عرض مقسوم، شريط أدوات أعلى الورقة، وشريط جانبي لخصائص الملاحظة، وحفظ تلقائي",
-  "released_at": "2026-12-15T11:54:29.497Z",
-  "sig": "sm94lXWnDMO3O5DGWmwmQEQjNXlaSxts4TaqS7Oriflf2nxeVh6V0g0zzx0XsfQ4qjLtO6QT/xEA3MXlKT7MCg=="
+  "notes": "3.10: أداء الفريق وتقييم العملاء والمكافآت والأهداف، الموظفون في جهات الاتصال، اختيار الفني من الموظفين، مرفقات الملاحظات، أزرار النوافذ",
+  "released_at": "2026-12-15T14:02:23.583Z",
+  "sig": "7OGanF3HVScB9/11p8dS4EzS6OLRbvBb0t4ZHeSBfkqxlnlgKAlO5wDF5svMBFZN2EEm0F9VhUnRo4r5stRFCQ=="
 }
