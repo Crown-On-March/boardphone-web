@@ -1,11 +1,11 @@
 {
-  "version": "3.11.0",
-  "file": "app-3.11.0.asar.gz",
-  "sha256": "833337f67851a442419fece25958d3568d69d2a38a6bf5f962fad4e66141e201",
-  "size": 46671654,
+  "version": "3.12.0",
+  "file": "app-3.12.0.asar.gz",
+  "sha256": "6fb8c2160df9f2a5e4d35818078dabf7bf633844919c89923c3e026f640bfcc5",
+  "size": 46892016,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "3.11.0: فقاعة الصفحات المفتوحة بجانب الشريط السفلي، والبحث باسم الماركة في كل خانات البحث مع زر فلتر «⏷ الماركة». Open pages bubble on the dock row; brand search in every product search + brand filter button.",
-  "released_at": "2026-12-16T15:21:33.330Z",
-  "sig": "ml5zW/FpZEyAzn/bxHVW2x0njsqjB+3zdWAENceHHW53iyUDw8BhwudzA1PqQR9opxx2iD7IsLusqwXnoBP7Dw=="
+  "notes": "طلب قطع الصيانة أسرع: قائمة موردين منسدلة مع البحث، «حفظ واطلب القطع» عند الاستلام، وشاشة «متابعة القطع» مع تذكير وتنبيه متكرر للتأخير.",
+  "released_at": "2026-12-16T19:14:55.409Z",
+  "sig": "8KMemxCDkuknbgJOXDlm3TfUvjBTFPDy2eDPFenxJpfR3oamHg2Aj8cQ5/RjcuFkAiVXbrOoLSK6hEQd+x+FDQ=="
 }
