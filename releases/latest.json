@@ -1,11 +1,11 @@
 {
-  "version": "3.10.0",
-  "file": "app-3.10.0.asar.gz",
-  "sha256": "d19f2176ec53f8289c35e361342bd4bd629a90ff2f2645181ba90a3f4f36b7cc",
-  "size": 46481098,
+  "version": "3.11.0",
+  "file": "app-3.11.0.asar.gz",
+  "sha256": "833337f67851a442419fece25958d3568d69d2a38a6bf5f962fad4e66141e201",
+  "size": 46671654,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "3.10: أداء الفريق وتقييم العملاء والمكافآت والأهداف، الموظفون في جهات الاتصال، اختيار الفني من الموظفين، مرفقات الملاحظات، أزرار النوافذ",
-  "released_at": "2026-12-15T16:58:34.203Z",
-  "sig": "7aXEDG13AF6vzi3MP62oD+GLT1sGRLTgTJjki9xaZWIKsfPtx271Ycq4t9CDxSpsb7IKOk4Nq/gilZF0nEgRBg=="
+  "notes": "3.11.0: فقاعة الصفحات المفتوحة بجانب الشريط السفلي، والبحث باسم الماركة في كل خانات البحث مع زر فلتر «⏷ الماركة». Open pages bubble on the dock row; brand search in every product search + brand filter button.",
+  "released_at": "2026-12-16T15:21:33.330Z",
+  "sig": "ml5zW/FpZEyAzn/bxHVW2x0njsqjB+3zdWAENceHHW53iyUDw8BhwudzA1PqQR9opxx2iD7IsLusqwXnoBP7Dw=="
 }
