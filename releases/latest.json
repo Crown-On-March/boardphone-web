@@ -1,11 +1,11 @@
 {
-  "version": "3.13.0",
-  "file": "app-3.13.0.asar.gz",
-  "sha256": "1b22cfa5a660d2c266c10b11bfbe70148d43bd990918a74bebfe34d1979a39e2",
-  "size": 49851787,
+  "version": "3.13.1",
+  "file": "app-3.13.1.asar.gz",
+  "sha256": "18a71126b4ccf3b0e0c666a87560cf3060dcbf460092beac267a54c76ac16a1f",
+  "size": 41747507,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "درج النقود يفتح حسب الحالات، الدفع من الدرج، شحن الخزائن، مهام الموظفين بصور إلزامية، نقل تحت منتج أسهل، تصدير التقارير، عدّ النقد بالأعداد",
-  "released_at": "2026-12-19T02:06:15.170Z",
-  "sig": "JkfwFglqfwKNKAE/Xc1zhVpwdj6ceWNbAH0RcvetdARHWSdWCrDbAiignUIX+geh+LDo4PBXhudB7s0IP6DUAg=="
+  "notes": "⚖ ضبط الأرصدة: الرصيد الحالي لكل الخزائن في نافذة واحدة، وتصفير الخزائن صار تبويباً فيها",
+  "released_at": "2026-12-19T02:57:36.647Z",
+  "sig": "dEcRZ/LybODvVGUDYTWO4gNV6A3QsDb+oPTjJeE7k2WeIfKYUoUHf1N45WoDbl7H4W9NY8un8I1RTKJaOe4gCw=="
 }
