@@ -1,11 +1,11 @@
 {
-  "version": "3.12.0",
-  "file": "app-3.12.0.asar.gz",
-  "sha256": "6fb8c2160df9f2a5e4d35818078dabf7bf633844919c89923c3e026f640bfcc5",
-  "size": 46892016,
+  "version": "3.13.0",
+  "file": "app-3.13.0.asar.gz",
+  "sha256": "1b22cfa5a660d2c266c10b11bfbe70148d43bd990918a74bebfe34d1979a39e2",
+  "size": 49851787,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "طلب قطع الصيانة أسرع: قائمة موردين منسدلة مع البحث، «حفظ واطلب القطع» عند الاستلام، وشاشة «متابعة القطع» مع تذكير وتنبيه متكرر للتأخير.",
-  "released_at": "2026-12-16T19:14:55.409Z",
-  "sig": "8KMemxCDkuknbgJOXDlm3TfUvjBTFPDy2eDPFenxJpfR3oamHg2Aj8cQ5/RjcuFkAiVXbrOoLSK6hEQd+x+FDQ=="
+  "notes": "درج النقود يفتح حسب الحالات، الدفع من الدرج، شحن الخزائن، مهام الموظفين بصور إلزامية، نقل تحت منتج أسهل، تصدير التقارير، عدّ النقد بالأعداد",
+  "released_at": "2026-12-19T02:06:15.170Z",
+  "sig": "JkfwFglqfwKNKAE/Xc1zhVpwdj6ceWNbAH0RcvetdARHWSdWCrDbAiignUIX+geh+LDo4PBXhudB7s0IP6DUAg=="
 }
