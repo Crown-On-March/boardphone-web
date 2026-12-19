@@ -1,11 +1,11 @@
 {
-  "version": "3.16.0",
-  "file": "app-3.16.0.asar.gz",
-  "sha256": "fc9a4491a6dc67b65a9c82dacdebddff5ef4a94e8f7ea81ac64e680cc0f4d292",
-  "size": 17985630,
+  "version": "3.16.1",
+  "file": "app-3.16.1.asar.gz",
+  "sha256": "e3a6b0c916ad75856303572a852ad86d4cf43f1717d24e583dc531ddc4e23b2e",
+  "size": 18002546,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "3.16.0: تعديل كميات الأنواع من نافذة واحدة وإظهار نوع المنتج، جرد أوضح، تقرير الإقفال بالمبيعات والأرباح لكل قسم، مسح إيصال جهاز الشحن ومطابقة رصيده عند الإقفال، لا ضريبة حتى تفعيل الفوترة الإلكترونية، صورة الملخص اليومي الجديدة",
-  "released_at": "2026-12-19T23:13:07.093Z",
-  "sig": "00pPB5FJW2adkYORwyH0MrMzV2M6BS3fMbv8kIQGgiPffdD/lO/M2f7VPQbnSmW0qI7CSeHkFy8bVvFHSgp7AA=="
+  "notes": "3.16.1: الجرد السابق (مراجعة كل جرد محفوظ وجرد كل منتج) لصاحب الصلاحية الكاملة، وزر اللغة ع / E في الخانات مع لغة ثابتة لكل خانة",
+  "released_at": "2026-12-19T23:49:55.308Z",
+  "sig": "GWwq3zY0mx9zRyKC1eRx72I8Q5hHnKGQ7Z3u4PfQNhb1TaYVTbbsSM/jaWkRa9PzoHnuyyY3ouiU80JEx5OGBw=="
 }
