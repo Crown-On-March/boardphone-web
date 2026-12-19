@@ -1,11 +1,11 @@
 {
-  "version": "3.14.0",
-  "file": "app-3.14.0.asar.gz",
-  "sha256": "baefce3d56288a94e24d9233f75cb88c81652551fa5439a66d6267a220c5c412",
-  "size": 41796261,
+  "version": "3.15.0",
+  "file": "app-3.15.0.asar.gz",
+  "sha256": "6fc432fc6e8be3bbabdb5bbfe569cdf2618c26902e7c6404d4d7aa9d9c4d6adc",
+  "size": 17938609,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "قارئ الجوال: «السحابة بطيئة» بدل «لا يوجد اتصال بالإنترنت» ويعيد المحاولة وحده · مسح سجلات الحضور من الإعدادات › الحضور",
-  "released_at": "2026-12-19T13:21:24.347Z",
-  "sig": "Xuq/fcwl/0TbMpukVUhZNQSncU52d6SBB66p3D1bif03rswcwJq3UmYyMD9LtvTQ1081JvOYnlkjooDJ6qiKDA=="
+  "notes": "3.15.0: الدفع بجهاز الشحن لبطاقات الشحن، مخزون المنتجات ذات الأنواع وعدد المبيعات، حذف نوع واحد من المنتج، حفظ صلاحية البيع بالجملة، تحسينات الفحص (ربط السحابة، حرف فواتير كل جهاز، تنبيه السلة المكررة، تحديث المحرك، الدليل يُنزَّل عند الفتح)",
+  "released_at": "2026-12-19T19:41:36.018Z",
+  "sig": "rAYa/XDJ+WX8MvxRshMmwZJTYNGvFh+K6fcIFmNn4WpK8G05g0f2Y4wYyPDmWPp/klAYqNqJeV1UIuA8sqCfBA=="
 }
