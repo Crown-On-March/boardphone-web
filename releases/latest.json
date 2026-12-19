@@ -1,11 +1,11 @@
 {
-  "version": "3.13.1",
-  "file": "app-3.13.1.asar.gz",
-  "sha256": "18a71126b4ccf3b0e0c666a87560cf3060dcbf460092beac267a54c76ac16a1f",
-  "size": 41747507,
+  "version": "3.14.0",
+  "file": "app-3.14.0.asar.gz",
+  "sha256": "baefce3d56288a94e24d9233f75cb88c81652551fa5439a66d6267a220c5c412",
+  "size": 41796261,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "⚖ ضبط الأرصدة: الرصيد الحالي لكل الخزائن في نافذة واحدة، وتصفير الخزائن صار تبويباً فيها",
-  "released_at": "2026-12-19T02:57:36.647Z",
-  "sig": "dEcRZ/LybODvVGUDYTWO4gNV6A3QsDb+oPTjJeE7k2WeIfKYUoUHf1N45WoDbl7H4W9NY8un8I1RTKJaOe4gCw=="
+  "notes": "قارئ الجوال: «السحابة بطيئة» بدل «لا يوجد اتصال بالإنترنت» ويعيد المحاولة وحده · مسح سجلات الحضور من الإعدادات › الحضور",
+  "released_at": "2026-12-19T13:21:24.347Z",
+  "sig": "Xuq/fcwl/0TbMpukVUhZNQSncU52d6SBB66p3D1bif03rswcwJq3UmYyMD9LtvTQ1081JvOYnlkjooDJ6qiKDA=="
 }
