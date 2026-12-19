@@ -1,11 +1,11 @@
 {
-  "version": "3.15.0",
-  "file": "app-3.15.0.asar.gz",
-  "sha256": "6fc432fc6e8be3bbabdb5bbfe569cdf2618c26902e7c6404d4d7aa9d9c4d6adc",
-  "size": 17938609,
+  "version": "3.16.0",
+  "file": "app-3.16.0.asar.gz",
+  "sha256": "fc9a4491a6dc67b65a9c82dacdebddff5ef4a94e8f7ea81ac64e680cc0f4d292",
+  "size": 17985630,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "3.15.0: الدفع بجهاز الشحن لبطاقات الشحن، مخزون المنتجات ذات الأنواع وعدد المبيعات، حذف نوع واحد من المنتج، حفظ صلاحية البيع بالجملة، تحسينات الفحص (ربط السحابة، حرف فواتير كل جهاز، تنبيه السلة المكررة، تحديث المحرك، الدليل يُنزَّل عند الفتح)",
-  "released_at": "2026-12-19T19:41:36.018Z",
-  "sig": "rAYa/XDJ+WX8MvxRshMmwZJTYNGvFh+K6fcIFmNn4WpK8G05g0f2Y4wYyPDmWPp/klAYqNqJeV1UIuA8sqCfBA=="
+  "notes": "3.16.0: تعديل كميات الأنواع من نافذة واحدة وإظهار نوع المنتج، جرد أوضح، تقرير الإقفال بالمبيعات والأرباح لكل قسم، مسح إيصال جهاز الشحن ومطابقة رصيده عند الإقفال، لا ضريبة حتى تفعيل الفوترة الإلكترونية، صورة الملخص اليومي الجديدة",
+  "released_at": "2026-12-19T23:13:07.093Z",
+  "sig": "00pPB5FJW2adkYORwyH0MrMzV2M6BS3fMbv8kIQGgiPffdD/lO/M2f7VPQbnSmW0qI7CSeHkFy8bVvFHSgp7AA=="
 }
