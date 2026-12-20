@@ -1,11 +1,11 @@
 {
-  "version": "3.16.2",
-  "file": "app-3.16.2.asar.gz",
-  "sha256": "a6d39b2b7b51d7508f4aa3e7d60dfcc0727e195fce5431a5dfb74eac8e8cd5d2",
-  "size": 18012472,
+  "version": "3.16.3",
+  "file": "app-3.16.3.asar.gz",
+  "sha256": "636419cb497383bfdbe8bb77af120280f36fba54b840ee86a5252f879d016455",
+  "size": 18012668,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "3.16.2: مسودة الجرد تُحفظ في السحابة 24 ساعة وتكمل من أي جهاز، وحفظ الجرد برمز المالك لمن لا يملك الصلاحية",
-  "released_at": "2026-12-20T00:05:14.174Z",
-  "sig": "eaAgrrwMa3PKb3FFx4FS0rPil2qNlG/gyUf72OUu3tA5HF9x/kVhXnTrFi36i+PbNEgLbDuJokZZW3qo3CdJBQ=="
+  "notes": "مجموع مخزون المنتج الرئيسي ظاهر في نافذة تعديل المنتج (العنوان + سطر المجموع)",
+  "released_at": "2026-12-20T00:29:14.601Z",
+  "sig": "EKKTjG4oAVqpupp1OqFieIHerjdOjT8HH9hlvjhuXnNurn+FmWI8lgyfgMwP0DJxMVwgun+Uhqn2Pc21J02wCw=="
 }
