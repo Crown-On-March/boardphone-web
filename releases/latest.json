@@ -1,11 +1,11 @@
 {
-  "version": "3.16.3",
-  "file": "app-3.16.3.asar.gz",
-  "sha256": "636419cb497383bfdbe8bb77af120280f36fba54b840ee86a5252f879d016455",
-  "size": 18012668,
+  "version": "3.16.4",
+  "file": "app-3.16.4.asar.gz",
+  "sha256": "689e8e7e54e665589d00faba07a857f900d0ef39719dd4b1ae97037b2087bce7",
+  "size": 18013449,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "مجموع مخزون المنتج الرئيسي ظاهر في نافذة تعديل المنتج (العنوان + سطر المجموع)",
-  "released_at": "2026-12-20T00:29:14.601Z",
-  "sig": "EKKTjG4oAVqpupp1OqFieIHerjdOjT8HH9hlvjhuXnNurn+FmWI8lgyfgMwP0DJxMVwgun+Uhqn2Pc21J02wCw=="
+  "notes": "تنبيه في نافذة المنتج عندما لا تعدّ الأنواع القطع + زر تشغيل تتبع المخزون",
+  "released_at": "2026-12-20T01:28:23.123Z",
+  "sig": "hkmp+m9nYIpX40+xyaPFGae4mkvT691NDAqoSpjs1saeY6xvLRKK2KX2jGm/H/bOIYDGHyiKklKW64xUDEZ+DA=="
 }
