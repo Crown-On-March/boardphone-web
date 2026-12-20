@@ -1,11 +1,11 @@
 {
-  "version": "3.16.1",
-  "file": "app-3.16.1.asar.gz",
-  "sha256": "e3a6b0c916ad75856303572a852ad86d4cf43f1717d24e583dc531ddc4e23b2e",
-  "size": 18002546,
+  "version": "3.16.2",
+  "file": "app-3.16.2.asar.gz",
+  "sha256": "a6d39b2b7b51d7508f4aa3e7d60dfcc0727e195fce5431a5dfb74eac8e8cd5d2",
+  "size": 18012472,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "3.16.1: الجرد السابق (مراجعة كل جرد محفوظ وجرد كل منتج) لصاحب الصلاحية الكاملة، وزر اللغة ع / E في الخانات مع لغة ثابتة لكل خانة",
-  "released_at": "2026-12-19T23:49:55.308Z",
-  "sig": "GWwq3zY0mx9zRyKC1eRx72I8Q5hHnKGQ7Z3u4PfQNhb1TaYVTbbsSM/jaWkRa9PzoHnuyyY3ouiU80JEx5OGBw=="
+  "notes": "3.16.2: مسودة الجرد تُحفظ في السحابة 24 ساعة وتكمل من أي جهاز، وحفظ الجرد برمز المالك لمن لا يملك الصلاحية",
+  "released_at": "2026-12-20T00:05:14.174Z",
+  "sig": "eaAgrrwMa3PKb3FFx4FS0rPil2qNlG/gyUf72OUu3tA5HF9x/kVhXnTrFi36i+PbNEgLbDuJokZZW3qo3CdJBQ=="
 }
