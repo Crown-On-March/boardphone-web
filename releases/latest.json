@@ -1,11 +1,11 @@
 {
-  "version": "3.17.0",
-  "file": "app-3.17.0.asar.gz",
-  "sha256": "472e6bfabeeaf93d262f235b26fdf1cfc025df87c9bf58ef5d53d889edeb6972",
-  "size": 18096528,
+  "version": "3.17.1",
+  "file": "app-3.17.1.asar.gz",
+  "sha256": "7ec71568b1d7e16c6bb39b83aeb1bd59ecf1454f95892bd4831f1f7553e36816",
+  "size": 18096487,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "رواتب الموظفين وجدولة المصروفات، خطوات إقفال اليوم والجرد، قواعد المنتجات، تغيير نوع المنتج الرئيسي، سحب منتج تحت منتج، وأكثر",
-  "released_at": "2026-12-20T02:32:28.436Z",
-  "sig": "VS3mmvDerN9V0nUcrvEZbhdzMLM25xJSUGUm6nfNgsDKEfyRq31UR9J6sXXWTgHfn7M80Cn99NQ1Cm2zB4DiBA=="
+  "notes": "إصلاح: خطأ عند فتح إقفال اليوم وطباعته، تقرير الجملة، ورسالة الخطأ في تبديل الموظف السريع",
+  "released_at": "2026-12-20T22:51:45.719Z",
+  "sig": "5xxz3bK9gLgYl9sRmAnQA/USFyqpJbw+QSGabxFl85+PV6GUqvBKJNMTF0jln5Gg9gEDin8IFDddR0YBeeK7AA=="
 }
