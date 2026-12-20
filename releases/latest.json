@@ -1,11 +1,11 @@
 {
-  "version": "3.16.4",
-  "file": "app-3.16.4.asar.gz",
-  "sha256": "689e8e7e54e665589d00faba07a857f900d0ef39719dd4b1ae97037b2087bce7",
-  "size": 18013449,
+  "version": "3.17.0",
+  "file": "app-3.17.0.asar.gz",
+  "sha256": "472e6bfabeeaf93d262f235b26fdf1cfc025df87c9bf58ef5d53d889edeb6972",
+  "size": 18096528,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "تنبيه في نافذة المنتج عندما لا تعدّ الأنواع القطع + زر تشغيل تتبع المخزون",
-  "released_at": "2026-12-20T01:28:23.123Z",
-  "sig": "hkmp+m9nYIpX40+xyaPFGae4mkvT691NDAqoSpjs1saeY6xvLRKK2KX2jGm/H/bOIYDGHyiKklKW64xUDEZ+DA=="
+  "notes": "رواتب الموظفين وجدولة المصروفات، خطوات إقفال اليوم والجرد، قواعد المنتجات، تغيير نوع المنتج الرئيسي، سحب منتج تحت منتج، وأكثر",
+  "released_at": "2026-12-20T02:32:28.436Z",
+  "sig": "VS3mmvDerN9V0nUcrvEZbhdzMLM25xJSUGUm6nfNgsDKEfyRq31UR9J6sXXWTgHfn7M80Cn99NQ1Cm2zB4DiBA=="
 }
