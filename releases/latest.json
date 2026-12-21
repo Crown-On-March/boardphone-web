@@ -1,11 +1,11 @@
 {
-  "version": "3.17.1",
-  "file": "app-3.17.1.asar.gz",
-  "sha256": "7ec71568b1d7e16c6bb39b83aeb1bd59ecf1454f95892bd4831f1f7553e36816",
-  "size": 18096487,
+  "version": "3.18.0",
+  "file": "app-3.18.0.asar.gz",
+  "sha256": "4db8dad936c59845c80a540f44d5a6f80fa6e4dfa47ac2d7b51da01c636cc5d6",
+  "size": 18419831,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "إصلاح: خطأ عند فتح إقفال اليوم وطباعته، تقرير الجملة، ورسالة الخطأ في تبديل الموظف السريع",
-  "released_at": "2026-12-20T22:51:45.719Z",
-  "sig": "5xxz3bK9gLgYl9sRmAnQA/USFyqpJbw+QSGabxFl85+PV6GUqvBKJNMTF0jln5Gg9gEDin8IFDddR0YBeeK7AA=="
+  "notes": "صحة المنصة، تصحيح طريقة الدفع وتعديل كامل الفاتورة المباعة، إرشادات وتنبيهات إقفال اليوم، تحذير فتح الدرج بالمفتاح، ونوعا المهام (عاجلة وغير عاجلة)",
+  "released_at": "2026-12-21T02:08:09.956Z",
+  "sig": "WjrYsm0CAwBy5GKclmi0QAwANtyOdZh742zHXZb4zT8UPyTNdtsuFQL37L0bCcPHeO3bs1+Adg87uOjz2Ir5CQ=="
 }
