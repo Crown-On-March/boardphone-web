@@ -1,11 +1,11 @@
 {
-  "version": "3.18.0",
-  "file": "app-3.18.0.asar.gz",
-  "sha256": "4db8dad936c59845c80a540f44d5a6f80fa6e4dfa47ac2d7b51da01c636cc5d6",
-  "size": 18419831,
+  "version": "3.19.0",
+  "file": "app-3.19.0.asar.gz",
+  "sha256": "7a3f76c92b1bba6508016c7547088b1935ad4f9c18702cef68775c9bf22a74da",
+  "size": 18465156,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "صحة المنصة، تصحيح طريقة الدفع وتعديل كامل الفاتورة المباعة، إرشادات وتنبيهات إقفال اليوم، تحذير فتح الدرج بالمفتاح، ونوعا المهام (عاجلة وغير عاجلة)",
-  "released_at": "2026-12-21T02:08:09.956Z",
-  "sig": "WjrYsm0CAwBy5GKclmi0QAwANtyOdZh742zHXZb4zT8UPyTNdtsuFQL37L0bCcPHeO3bs1+Adg87uOjz2Ir5CQ=="
+  "notes": "إقفال اليوم في خمسة أقسام مع سجل الإقفالات وتأكيد مصروفات الدرج، تقرير المبيعات والأرباح الموحّد، ملف الموظف، تكليف الموظف من الملاحظات وإنجاز المهمة بضغطة، وإصلاحات الحفظ في الإعدادات",
+  "released_at": "2026-12-24T05:37:27.793Z",
+  "sig": "hm78+pzeYnmSYL58pBVDSFIIV5uhwB2EtqvT0yhLMuxjtSoV/tfaV2T+w5beyZ3kupRXZ1HfWabMGK/Oaq+aCw=="
 }
