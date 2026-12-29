@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>مزامنة Google · Google sync</title>
+<!-- 3.22 Google's sign-in comes back here (Edge Function google-contacts -> 302). Nothing is sent from this page. -->
+<style>
+@font-face{font-family:Almarai;src:url(fonts/Almarai-400.woff2) format('woff2');font-weight:400}
+@font-face{font-family:Almarai;src:url(fonts/Almarai-800.woff2) format('woff2');font-weight:800}
+:root{color-scheme:light dark;--bg:#F4F5FA;--card:#fff;--ink:#1A1C33;--mut:#5A5F75;--ok:#1E9E62;--bad:#C0392B}
+@media (prefers-color-scheme:dark){:root{--bg:#0F1020;--card:#181A2E;--ink:#E9EAF5;--mut:#9A9DBA;--ok:#34D399;--bad:#F87171}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font-family:Almarai,system-ui,sans-serif;padding:20px}
+main{background:var(--card);border-radius:20px;padding:34px 30px;max-width:460px;width:100%;text-align:center;box-shadow:0 12px 40px rgba(28,26,79,.12)}
+.ic{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;font-size:38px;font-weight:800;color:#fff;background:var(--ok)}
+.bad .ic{background:var(--bad)}
+h1{font-size:22px;margin:0 0 8px}
+p{line-height:1.9;margin:6px 0;color:var(--mut)}
+.en{direction:ltr;font-size:14px}
+b{color:var(--ink)}
+button{margin-top:18px;min-height:46px;padding:8px 26px;border:0;border-radius:12px;background:#2F55D4;color:#fff;font:inherit;font-weight:800;font-size:15px;cursor:pointer}
+button:focus-visible{outline:3px solid #8FA6FF;outline-offset:3px}
+</style>
+</head>
+<body>
+<main id="m" role="status" aria-live="polite">
+  <div class="ic" id="ic" aria-hidden="true">✓</div>
+  <h1 id="h"></h1>
+  <p id="ar"></p>
+  <p class="en" id="en"></p>
+  <button type="button" id="close">إغلاق النافذة · Close</button>
+</main>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var ok = q.get('ok') === '1';
+  var why = q.get('why') || 'error';
+  var T = {
+    cancel: ['لم تتم الموافقة في صفحة Google.', 'Google sign-in was cancelled.'],
+    owner: ['الربط لمالك المحل فقط.', 'Only the shop owner can connect.'],
+    scope: ['لم يُسمح بالوصول إلى جهات الاتصال. أعد المحاولة وضع علامة على «جهات الاتصال».', 'Contacts access was not allowed. Try again and tick «Contacts».'],
+    refresh: ['لم تعطِ Google مفتاح الدخول الدائم. أزل التطبيق من حسابك في Google ثم أعد الربط.', 'Google gave no lasting key. Remove the app from your Google account, then connect again.'],
+    gsync_not_set_up: ['مفتاح Google غير مضبوط في السحابة بعد.', 'The Google key is not set up in the cloud yet.']
+  };
+  var t = T[why] || ['حدث خطأ. أعد المحاولة من البرنامج.', 'Something went wrong. Try again from the app.'];
+  document.getElementById('h').textContent = ok ? 'تم ربط حساب Google' : 'لم يتم الربط';
+  if (ok) {
+    var ar = document.getElementById('ar');
+    ar.textContent = 'الحساب: ';
+    var b = document.createElement('b'); b.dir = 'ltr'; b.textContent = q.get('email') || 'Google'; ar.appendChild(b);
+    ar.appendChild(document.createTextNode(' · ارجع إلى البرنامج لمعاينة التغييرات قبل البدء.'));
+    document.getElementById('en').textContent = 'Connected. Go back to the app to preview the changes before starting.';
+  } else {
+    document.getElementById('m').className = 'bad';
+    document.getElementById('ic').textContent = '!';
+    document.getElementById('ar').textContent = t[0];
+    document.getElementById('en').textContent = t[1];
+  }
+  history.replaceState(null, '', location.pathname);
+  document.getElementById('close').onclick = function () { window.close(); };
+})();
+</script>
+</body>
+</html>
