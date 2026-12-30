@@ -1,11 +1,11 @@
 {
-  "version": "3.26.0",
-  "file": "app-3.26.0.asar.gz",
-  "sha256": "9b2ede905bfc4f7e0d8ea070c6171de2961461f1de52c903c04f4e6d85c6d8d9",
-  "size": 18833351,
+  "version": "3.27.0",
+  "file": "app-3.27.0.asar.gz",
+  "sha256": "487a707aeb8d6c871b120f6a71273b9f869aecf22e34c990d67b27516ed32dca",
+  "size": 18835881,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "",
-  "released_at": "2026-12-30T22:41:20.064Z",
-  "sig": "FJWOrdHzgavcOkFZOXd04ugRCUIfsz2DJFWcNsGklgo84WXrQ5eqlCMs6pmrZh64Yij5PAMJSO012SsInSXnBg=="
+  "notes": "شكل الجوال المختصر لمدير المحل",
+  "released_at": "2026-12-30T23:05:51.746Z",
+  "sig": "ewt/Ks0ePnHiKaoTwuaVc/Rr9kGwox7Kgv3RkKI+CB4kESWH5Ln+e/Pzj8jPW4628s1Jje079dC2po71hvhEAQ=="
 }
