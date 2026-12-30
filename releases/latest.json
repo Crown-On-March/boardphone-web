@@ -1,11 +1,11 @@
 {
-  "version": "3.25.0",
-  "file": "app-3.25.0.asar.gz",
-  "sha256": "cbf599c394f3fe6fc7dd2f338fc16b5203388826dd6eefee14ae6e13db695623",
-  "size": 18808699,
+  "version": "3.26.0",
+  "file": "app-3.26.0.asar.gz",
+  "sha256": "9b2ede905bfc4f7e0d8ea070c6171de2961461f1de52c903c04f4e6d85c6d8d9",
+  "size": 18833351,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "إقفال اليوم يعرض مبيعات كل الموظفين + مبيعات كل موظف، تبويب «💳 الدفع» في الإعدادات، «مهامي» في قائمة «المزيد» على الجوال، والنوافذ المنبثقة تُغلق خلال 5 ثوانٍ",
-  "released_at": "2026-12-30T21:22:46.121Z",
-  "sig": "VPTVAVKTjf0NoGTkqnv0jvGWFbpVs44Ty5r9p2mGEPxWVgE4AWL9meBMVgsrOEW0eRQCtoySnNaK6DuQx73vAA=="
+  "notes": "",
+  "released_at": "2026-12-30T22:41:20.064Z",
+  "sig": "FJWOrdHzgavcOkFZOXd04ugRCUIfsz2DJFWcNsGklgo84WXrQ5eqlCMs6pmrZh64Yij5PAMJSO012SsInSXnBg=="
 }
