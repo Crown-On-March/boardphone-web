@@ -1,11 +1,11 @@
 {
-  "version": "3.23.0",
-  "file": "app-3.23.0.asar.gz",
-  "sha256": "88c64993ed9a6746bc888a217652f661b6866924ee448662c65853ce3fa5b110",
-  "size": 18801138,
+  "version": "3.24.0",
+  "file": "app-3.24.0.asar.gz",
+  "sha256": "eedf6dad4d8bcc6e07cdd38439587e9e33db3103c0c60809be0c5d3d3d7ab3b4",
+  "size": 18804035,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "البيع بالآجل «آجل» مع حسابات العملاء والتحصيل، ساعات العمل اليومية والأسبوعية والشهرية في ملف الموظف وتقرير الساعات وفترة الرواتب، الوقت بنظام 12 ساعة، إطار أخضر لمن سجّل حضوره، ورابط «أضف إلى التقويم» في رسالة جدول الموظفين",
-  "released_at": "2026-12-30T01:37:39.897Z",
-  "sig": "mTaywVxNno/hckvvVi35WoEVuus9KDyGGW900Hi34q+ZavBCPJwHhbX65OU2N/8N5wNY+oJEi0MBjm1jnrs8Bg=="
+  "notes": "أزرار الدفع: إظهار وإخفاء وترتيب طرق الدفع في شاشة البيع من الإعدادات",
+  "released_at": "2026-12-30T12:37:30.729Z",
+  "sig": "U/QQeLvB30ErA4oQYkCievwT/DCRhlbDnElRxgx5RzNhx0s3i/jlUqlyYrDgIJi2w461dRvLcGtv2WIrgN3fCA=="
 }
