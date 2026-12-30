@@ -1,11 +1,11 @@
 {
-  "version": "3.24.0",
-  "file": "app-3.24.0.asar.gz",
-  "sha256": "eedf6dad4d8bcc6e07cdd38439587e9e33db3103c0c60809be0c5d3d3d7ab3b4",
-  "size": 18804035,
+  "version": "3.25.0",
+  "file": "app-3.25.0.asar.gz",
+  "sha256": "cbf599c394f3fe6fc7dd2f338fc16b5203388826dd6eefee14ae6e13db695623",
+  "size": 18808699,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "أزرار الدفع: إظهار وإخفاء وترتيب طرق الدفع في شاشة البيع من الإعدادات",
-  "released_at": "2026-12-30T12:37:30.729Z",
-  "sig": "U/QQeLvB30ErA4oQYkCievwT/DCRhlbDnElRxgx5RzNhx0s3i/jlUqlyYrDgIJi2w461dRvLcGtv2WIrgN3fCA=="
+  "notes": "إقفال اليوم يعرض مبيعات كل الموظفين + مبيعات كل موظف، تبويب «💳 الدفع» في الإعدادات، «مهامي» في قائمة «المزيد» على الجوال، والنوافذ المنبثقة تُغلق خلال 5 ثوانٍ",
+  "released_at": "2026-12-30T21:22:46.121Z",
+  "sig": "VPTVAVKTjf0NoGTkqnv0jvGWFbpVs44Ty5r9p2mGEPxWVgE4AWL9meBMVgsrOEW0eRQCtoySnNaK6DuQx73vAA=="
 }
