@@ -1,11 +1,11 @@
 {
-  "version": "3.28.0",
-  "file": "app-3.28.0.asar.gz",
-  "sha256": "e095b3c21353b6936e79337b931efa18f3275eebacb203b2479da7a72d326f1a",
-  "size": 18837487,
+  "version": "3.29.0",
+  "file": "app-3.29.0.asar.gz",
+  "sha256": "9bcd2aa2d0590af1f36f40b5337f5b8b1e489c6328b96ab9ee43fd37b4d146f7",
+  "size": 18882009,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
   "notes": "",
-  "released_at": "2027-01-01T00:37:47.632Z",
-  "sig": "fjkRjP1sCywnNIQsQForp51hqcvkR+Rmf4Xq0wex3qHOha/iCXoeIm/e66FRG62tc3Tb/Uo8ajQNP7IUOSAjBQ=="
+  "released_at": "2027-01-01T22:51:33.113Z",
+  "sig": "YFjZWu/Jwng5X2iryzGXxgmOZsPPVVqmb+3GqnCVW6w5m/uLP4Dvo7VsRwDNWHgR7gZfCYzTHUZGBMVT/5V2Bg=="
 }
