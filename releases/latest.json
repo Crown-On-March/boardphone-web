@@ -1,11 +1,11 @@
 {
-  "version": "3.30.0",
-  "file": "app-3.30.0.asar.gz",
-  "sha256": "9fbfb03a434777a6cb1d05275b9a9d0165c8c8c132b5a1a82a14176617d0a5f2",
-  "size": 18887745,
+  "version": "3.31.0",
+  "file": "app-3.31.0.asar.gz",
+  "sha256": "2d2dbecdd1ba4c43f2473da6190b153c5812a0ce7fbd55a90d62f72410299cd8",
+  "size": 18896575,
   "electron": "44.12.2",
   "min_bundled": "1.1.0",
-  "notes": "",
-  "released_at": "2027-01-02T09:52:10.139Z",
-  "sig": "2ROLR6FQLmClOAtcYPyY+53ponvaMY5qCGEc8tnHm4fD3O3UZcnUOJwOTPJp26gkGmcinr2tXSubuSlKQbqPDw=="
+  "notes": "سجل الحضور الجديد: اختر الموظف ثم سجله مع الفلاتر وتقرير الحضور · الأوقات بنظام 24 ساعة وبجانبها 12 ساعة (وفي تنبيهات الحضور والانصراف)",
+  "released_at": "2027-01-02T12:48:20.988Z",
+  "sig": "IOvhcygXHqyjYPceVXNofTbeT4YZUWcmYrFk5dH3PR3EuA/Y+Isogx/myySjL5SZ3RImaN7vUr7NORRtKn8dDg=="
 }
